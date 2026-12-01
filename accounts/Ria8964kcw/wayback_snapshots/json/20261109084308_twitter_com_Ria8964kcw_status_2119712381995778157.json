@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2119712381995778157",
+    "created_at": "2026-11-09T08:43:08.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:43:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119712381995778157"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gozodochilde/s…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/gozodochilde/status/2119521058869088628",
+          "start": 8,
+          "url": "https://t.co/lidn7JItkC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119712381995778157",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119521058869088628",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "下次见面玩这个 https://t.co/lidn7JItkC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2119712381995778157",
+        "created_at": "2026-11-09T08:43:08.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119712381995778157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gozodochilde/s…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/gozodochilde/status/2119521058869088628",
+              "start": 8,
+              "url": "https://t.co/lidn7JItkC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119712381995778157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521058869088628",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "下次见面玩这个 https://t.co/lidn7JItkC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701315811405676544",
+        "conversation_id": "2119521058869088628",
+        "created_at": "2026-11-08T20:02:53.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:02:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119521058869088628"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119521058869088628",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 188,
+          "impression_count": 53539,
+          "like_count": 6734,
+          "quote_count": 144,
+          "reply_count": 34,
+          "retweet_count": 2236
+        },
+        "reply_settings": "everyone",
+        "text": "*flertando*\n- posso passar fumaça pra sua boca?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2119712381995778157",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 402,
+          "like_count": 13401,
+          "listed_count": 0,
+          "media_count": 507,
+          "tweet_count": 6797
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-11T19:24:42.000Z",
+        "description": "♱ ⊹ ۪ ࣪ ꒰ No alarms and no surprises | ele/dele 𖤐 ࣪ ׅ\n#emotwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 54,
+                "tag": "emotwt"
+              }
+            ]
+          }
+        },
+        "id": "1701315811405676544",
+        "is_identity_verified": false,
+        "location": ":3",
+        "most_recent_tweet_id": "2119538002838061497",
+        "name": "🐁 Ash 𖤐",
+        "pinned_tweet_id": "2091026923925200940",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1701315811405676544/1772094357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114928533889785859/y78sDhYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3676,
+          "following_count": 2153,
+          "like_count": 29577,
+          "listed_count": 34,
+          "media_count": 2261,
+          "tweet_count": 37043
+        },
+        "url": "",
+        "username": "gozodochilde",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

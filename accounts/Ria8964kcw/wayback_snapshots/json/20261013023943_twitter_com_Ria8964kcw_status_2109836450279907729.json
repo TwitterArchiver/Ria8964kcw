@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109836450279907729",
+    "created_at": "2026-10-13T02:39:43.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T03:39:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109836450279907729"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gpcr_1967/stat…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/gpcr_1967/status/2109683879602692578",
+          "start": 5,
+          "url": "https://t.co/au71R3QiX7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109836450279907729",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109683879602692578",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "脑残粥批 https://t.co/au71R3QiX7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2134,
+        "media_key": "3_2109683658214834176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUcaHAxXgAACmeA.jpg",
+        "width": 960
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2109683692679380992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUcaJBKWwAAUtRU.jpg",
+        "width": 869
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109836450279907729",
+        "created_at": "2026-10-13T02:39:43.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T03:39:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109836450279907729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gpcr_1967/stat…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/gpcr_1967/status/2109683879602692578",
+              "start": 5,
+              "url": "https://t.co/au71R3QiX7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109836450279907729",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109683879602692578",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "脑残粥批 https://t.co/au71R3QiX7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109683658214834176",
+            "3_2109683692679380992"
+          ]
+        },
+        "author_id": "1802228543989878784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109683879602692578",
+        "created_at": "2026-10-12T16:33:27.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:33:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109683879602692578"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OVU0eGcbKe",
+              "end": 31,
+              "expanded_url": "https://x.com/GPCR_1967/status/2109683879602692578/photo/1",
+              "media_key": "3_2109683658214834176",
+              "start": 8,
+              "url": "https://t.co/OVU0eGcbKe"
+            },
+            {
+              "display_url": "pic.x.com/OVU0eGcbKe",
+              "end": 31,
+              "expanded_url": "https://x.com/GPCR_1967/status/2109683879602692578/photo/1",
+              "media_key": "3_2109683692679380992",
+              "start": 8,
+              "url": "https://t.co/OVU0eGcbKe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109683879602692578",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109683658214834176"
+          },
+          {
+            "media_key": "3_2109683692679380992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5686,
+          "like_count": 43,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "二游痴也是神了 https://t.co/OVU0eGcbKe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109836450279907729",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12712,
+          "listed_count": 0,
+          "media_count": 461,
+          "tweet_count": 6280
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-16T06:35:55.000Z",
+        "description": "是二次元害了我吗？",
+        "id": "1802228543989878784",
+        "is_identity_verified": false,
+        "location": "朱加什维利格勒",
+        "most_recent_tweet_id": "2109683879602692578",
+        "name": "朱加什维利格勒广播台",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802228543989878784/1789654465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024491543600545792/lAAy8PL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 681,
+          "following_count": 306,
+          "like_count": 14240,
+          "listed_count": 2,
+          "media_count": 401,
+          "tweet_count": 4779
+        },
+        "url": "",
+        "username": "GPCR_1967",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

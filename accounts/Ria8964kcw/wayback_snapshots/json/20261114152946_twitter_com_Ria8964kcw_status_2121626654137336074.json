@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2121626654137336074",
+    "created_at": "2026-11-14T15:29:46.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T16:29:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121626654137336074"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dokigirlluv/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/dokigirlluv/status/2121313128390733999",
+          "start": 15,
+          "url": "https://t.co/qOQlJ3E1a8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121626654137336074",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121313128390733999",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这帮孩子都没有父母的你们看看 https://t.co/qOQlJ3E1a8"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23706,
+        "height": 1920,
+        "media_key": "13_2121313043418431489",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121313043418431489/img/41rdQq0JZrPppDMn.jpg",
+        "public_metrics": {
+          "view_count": 887
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121313043418431489/vid/avc1/720x1280/MzgDVe9cMScl1te5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121313043418431489/vid/avc1/480x852/cNF9otAjSBy1AbIx.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121313043418431489/vid/avc1/320x568/WSvqA5SPO0w97HTo.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121313043418431489/vid/avc1/1080x1920/jKhT3m7zPzCshrwy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121313043418431489/pl/XDW4k5ApirE1ee4C.m3u8?v=94e"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2121626654137336074",
+        "created_at": "2026-11-14T15:29:46.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121626654137336074"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dokigirlluv/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/dokigirlluv/status/2121313128390733999",
+              "start": 15,
+              "url": "https://t.co/qOQlJ3E1a8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121626654137336074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121313128390733999",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这帮孩子都没有父母的你们看看 https://t.co/qOQlJ3E1a8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121313043418431489"
+          ]
+        },
+        "author_id": "1919090536180600832",
+        "conversation_id": "2121313128390733999",
+        "created_at": "2026-11-13T18:43:56.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121313128390733999"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I3xklOSVQq",
+              "end": 115,
+              "expanded_url": "https://x.com/dokigirlluv/status/2121313128390733999/video/1",
+              "media_key": "13_2121313043418431489",
+              "start": 92,
+              "url": "https://t.co/I3xklOSVQq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121313128390733999",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121313043418431489"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3116,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "nyashk和scenc主题的udg锐舞活动\n60为入场票 150双人签售互动票\n@索菲亚\n11.28 广东SDlive house \n票务已上小程序 咨询：Morelove_000 https://t.co/I3xklOSVQq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2121626654137336074",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 401,
+          "like_count": 13470,
+          "listed_count": 0,
+          "media_count": 507,
+          "tweet_count": 6839
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-04T18:03:42.000Z",
+        "description": "doki girl https://t.co/k2PgJQzyvq\n好友位199 购买请私信我",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/sophiasssophia1",
+                "end": 33,
+                "expanded_url": "https://t.me/sophiasssophia1",
+                "start": 10,
+                "url": "https://t.co/k2PgJQzyvq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sophia1jia?stk…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sophia1jia?stkn=MXdyYjB5a3NwaGhraQ%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/oLYXCywCmM"
+              }
+            ]
+          }
+        },
+        "id": "1919090536180600832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121603312441303474",
+        "name": "Sophia",
+        "pinned_tweet_id": "2121313128390733999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919090536180600832/1781032386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114051483079774208/L1yOrcWL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26150,
+          "following_count": 42,
+          "like_count": 2019,
+          "listed_count": 6,
+          "media_count": 293,
+          "tweet_count": 758
+        },
+        "url": "https://t.co/oLYXCywCmM",
+        "username": "dokigirlluv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

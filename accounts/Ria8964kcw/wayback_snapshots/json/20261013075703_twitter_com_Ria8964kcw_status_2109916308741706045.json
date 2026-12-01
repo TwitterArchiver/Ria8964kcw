@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109916308741706045",
+    "created_at": "2026-10-13T07:57:03.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:57:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109916308741706045"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/axian2000/stat…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/axian2000/status/2109713069538697707",
+          "start": 4,
+          "url": "https://t.co/ysbPiRzVeA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109916308741706045",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109713069538697707",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "代羡澄 https://t.co/ysbPiRzVeA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 162000,
+        "height": 848,
+        "media_key": "13_2109712392120938496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109712392120938496/img/ZeCBqFf93DEGLlbA.jpg",
+        "public_metrics": {
+          "view_count": 117711
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109712392120938496/vid/avc1/320x424/1r2SfFL8bIDmrNFt.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109712392120938496/vid/avc1/480x636/aT0gsIbahm1W5fwG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109712392120938496/vid/avc1/640x848/2XpLVxrtIFY1I87p.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109712392120938496/pl/Ytq42rOHG3WD0aUs.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109916308741706045",
+        "created_at": "2026-10-13T07:57:03.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:57:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109916308741706045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/axian2000/stat…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/axian2000/status/2109713069538697707",
+              "start": 4,
+              "url": "https://t.co/ysbPiRzVeA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109916308741706045",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109713069538697707",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "代羡澄 https://t.co/ysbPiRzVeA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109712392120938496"
+          ]
+        },
+        "author_id": "1947333877103792129",
+        "conversation_id": "2109713069538697707",
+        "created_at": "2026-10-12T18:29:27.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T19:29:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109713069538697707"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r84GnKNoIW",
+              "end": 30,
+              "expanded_url": "https://x.com/axian2000/status/2109713069538697707/video/1",
+              "media_key": "13_2109712392120938496",
+              "start": 7,
+              "url": "https://t.co/r84GnKNoIW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109713069538697707",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109712392120938496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 306,
+          "impression_count": 152299,
+          "like_count": 684,
+          "quote_count": 3,
+          "reply_count": 178,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "这位同学好凶 https://t.co/r84GnKNoIW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109916308741706045",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12723,
+          "listed_count": 0,
+          "media_count": 462,
+          "tweet_count": 6283
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T16:32:42.000Z",
+        "description": "没啥特长，就是消息比较灵通。\n看看热闹，聊聊八卦，偶尔分享点好看的。",
+        "id": "1947333877103792129",
+        "is_identity_verified": false,
+        "location": "Kowloon City District",
+        "most_recent_tweet_id": "2109713069538697707",
+        "name": "阿闲(互fo)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947333877103792129/1790760320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105227435788955648/S3K2NV5F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5344,
+          "following_count": 2311,
+          "like_count": 13,
+          "listed_count": 7,
+          "media_count": 135,
+          "tweet_count": 2432
+        },
+        "url": "",
+        "username": "axian2000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

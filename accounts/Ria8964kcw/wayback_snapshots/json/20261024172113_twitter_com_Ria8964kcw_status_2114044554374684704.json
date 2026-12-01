@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2114044554374684704",
+    "created_at": "2026-10-24T17:21:13.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T18:21:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114044554374684704"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1808158160047558657",
+          "start": 3,
+          "username": "RocketRassvet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114044554374684704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113661232146223490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RocketRassvet: 反妈贼我们来操你毛了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2114044554374684704",
+        "created_at": "2026-10-24T17:21:13.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:21:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114044554374684704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1808158160047558657",
+              "start": 3,
+              "username": "RocketRassvet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114044554374684704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113661232146223490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RocketRassvet: 反妈贼我们来操你毛了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1808158160047558657",
+        "conversation_id": "2113661232146223490",
+        "created_at": "2026-10-23T15:58:02.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113661232146223490"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113661232146223490",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1295,
+          "like_count": 50,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "反妈贼我们来操你毛了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2114044554374684704",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 376,
+          "like_count": 13098,
+          "listed_count": 0,
+          "media_count": 490,
+          "tweet_count": 6549
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-02T15:18:09.000Z",
+        "description": "亿万家人必须死",
+        "id": "1808158160047558657",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2114034474581442839",
+        "name": "潮顾骚孩爱玩家肃主义",
+        "pinned_tweet_id": "1889717137440231915",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1808158160047558657/1781142469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049250793950507008/F_H_He2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 327,
+          "following_count": 378,
+          "like_count": 13643,
+          "listed_count": 1,
+          "media_count": 423,
+          "tweet_count": 2938
+        },
+        "url": "",
+        "username": "RocketRassvet",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

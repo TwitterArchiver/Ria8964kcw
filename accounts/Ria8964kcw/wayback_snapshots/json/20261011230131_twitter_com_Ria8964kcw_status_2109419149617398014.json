@@ -1,0 +1,185 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109418477274677595",
+    "created_at": "2026-10-11T23:01:31.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T00:01:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109419149617398014"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2109419149617398014",
+    "in_reply_to_user_id": "1741807657110147073",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109418477274677595",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好事都被你做尽了，做了坏事却每每总是身不由己！逼不得已！有什么难言之隐的苦衷！苦衷？！什么都不告诉我，把我当傻瓜一样！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109418477274677595",
+        "created_at": "2026-10-11T23:01:31.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:01:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109419149617398014"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109419149617398014",
+        "in_reply_to_user_id": "1741807657110147073",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109418477274677595",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好事都被你做尽了，做了坏事却每每总是身不由己！逼不得已！有什么难言之隐的苦衷！苦衷？！什么都不告诉我，把我当傻瓜一样！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109418477274677595",
+        "created_at": "2026-10-11T22:58:50.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:58:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109418477274677595"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109418477274677595",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "“金凌周身一震，肩头耷拉下来，神情也萎靡了。魏无羡动了动嘴唇，终是没能说出什么，蓝忘机回过身，握住他的手。那头江澄还不依不饶，大骂道：“魏无羡，究竟先违背自己誓言、背叛我们江家的人是谁？你自己说说，将来我做家主，你做我的下属，一辈子扶持我，姑苏蓝氏有双璧我们云梦江氏就有双杰，永远不背叛我不背叛江家，这话是谁说的？！我问你这话都是谁说的？！都他妈被你吃下去了！？”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“金凌周身一震，肩头耷拉下来，神情也萎靡了。魏无羡动了动嘴唇，终是没能说出什么，蓝忘机回过身，握住他的手。那头江澄还不依不饶，大骂道：“魏无羡，究竟先违背自己誓言、背叛我们江家的人是谁？你自己说说，将来我做家主，你做我的下属，一辈子扶持我，姑苏蓝氏有双璧我们云梦江氏就有双杰，永远不"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109419149617398014",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12679,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 6249
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

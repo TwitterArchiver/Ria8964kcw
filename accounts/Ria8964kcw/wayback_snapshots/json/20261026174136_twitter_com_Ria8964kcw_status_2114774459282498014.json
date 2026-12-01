@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2114774459282498014",
+    "created_at": "2026-10-26T17:41:36.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T18:41:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114774459282498014"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mshu4928/statu…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/mshu4928/status/2114212426585694653",
+          "start": 3,
+          "url": "https://t.co/Zx9ENMHzuI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114774459282498014",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114212426585694653",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "分享 https://t.co/Zx9ENMHzuI"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 74837,
+        "height": 1270,
+        "media_key": "13_2114212347057418240",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114212347057418240/img/tB6ihwZXpt-cTbAU.jpg",
+        "public_metrics": {
+          "view_count": 1082724
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114212347057418240/vid/avc1/320x564/uzUTCJStf8GKvsUa.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114212347057418240/vid/avc1/480x846/0U4JHue9f4tSMG5Q.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114212347057418240/vid/avc1/720x1270/GGh3KFq7_ifijZbQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114212347057418240/pl/NxA3zgpLwNERHWbA.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2114774459282498014",
+        "created_at": "2026-10-26T17:41:36.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T18:41:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114774459282498014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mshu4928/statu…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/mshu4928/status/2114212426585694653",
+              "start": 3,
+              "url": "https://t.co/Zx9ENMHzuI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114774459282498014",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114212426585694653",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "分享 https://t.co/Zx9ENMHzuI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114212347057418240"
+          ]
+        },
+        "author_id": "2103458153958678528",
+        "conversation_id": "2114212426585694653",
+        "created_at": "2026-10-25T04:28:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:28:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114212426585694653"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XfwXm6lb1s",
+              "end": 40,
+              "expanded_url": "https://x.com/mshu4928/status/2114212426585694653/video/1",
+              "media_key": "13_2114212347057418240",
+              "start": 17,
+              "url": "https://t.co/XfwXm6lb1s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114212426585694653",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114212347057418240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1410,
+          "impression_count": 1628889,
+          "like_count": 4641,
+          "quote_count": 16,
+          "reply_count": 388,
+          "retweet_count": 227
+        },
+        "reply_settings": "everyone",
+        "text": "找🐔只看不干，估计他要挨揍了这次 https://t.co/XfwXm6lb1s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2114774459282498014",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 379,
+          "like_count": 13185,
+          "listed_count": 0,
+          "media_count": 494,
+          "tweet_count": 6606
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T12:24:32.000Z",
+        "description": "AIGC视觉-美学探索，自媒体运营，大A韭菜。\n社会观察，两性，段子，搞笑抽象，吃瓜，八卦吐槽。\n喜欢可以关注。",
+        "id": "2103458153958678528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114769012462899493",
+        "name": "漫书",
+        "pinned_tweet_id": "2114212426585694653",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103458153958678528/1792433290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109689712516689920/2CZaHaXK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4733,
+          "following_count": 3307,
+          "like_count": 3064,
+          "listed_count": 0,
+          "media_count": 350,
+          "tweet_count": 3948
+        },
+        "url": "",
+        "username": "mshu4928",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

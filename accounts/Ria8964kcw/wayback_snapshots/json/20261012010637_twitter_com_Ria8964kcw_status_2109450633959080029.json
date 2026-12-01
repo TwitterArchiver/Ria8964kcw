@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109217007153676708",
+    "created_at": "2026-10-12T01:06:37.000Z",
+    "display_text_range": [
+      40,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T02:06:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109450633959080029"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1990408058997182464",
+          "start": 0,
+          "username": "ZuckerLee2778"
+        },
+        {
+          "end": 27,
+          "id": "1883803174395674624",
+          "start": 15,
+          "username": "xjnpng56514"
+        },
+        {
+          "end": 39,
+          "id": "1637395614055952384",
+          "start": 28,
+          "username": "Furinanatw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109450633959080029",
+    "in_reply_to_user_id": "1990408058997182464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109312971004657805",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZuckerLee2778 @xjnpng56514 @Furinanatw 外服bing第一个应该给你跳的是wiki"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109217007153676708",
+        "created_at": "2026-10-12T01:06:37.000Z",
+        "display_text_range": [
+          40,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:06:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109450633959080029"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1990408058997182464",
+              "start": 0,
+              "username": "ZuckerLee2778"
+            },
+            {
+              "end": 27,
+              "id": "1883803174395674624",
+              "start": 15,
+              "username": "xjnpng56514"
+            },
+            {
+              "end": 39,
+              "id": "1637395614055952384",
+              "start": 28,
+              "username": "Furinanatw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109450633959080029",
+        "in_reply_to_user_id": "1990408058997182464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109312971004657805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZuckerLee2778 @xjnpng56514 @Furinanatw 外服bing第一个应该给你跳的是wiki"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990408058997182464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026414838",
+              "name": "Bing"
+            }
+          }
+        ],
+        "conversation_id": "2109217007153676708",
+        "created_at": "2026-10-11T15:59:36.000Z",
+        "display_text_range": [
+          25,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109312971004657805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1883803174395674624",
+              "start": 0,
+              "username": "xjnpng56514"
+            },
+            {
+              "end": 24,
+              "id": "1637395614055952384",
+              "start": 13,
+              "username": "Furinanatw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109312971004657805",
+        "in_reply_to_user_id": "1883803174395674624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 624,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109282937028088198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xjnpng56514 @Furinanatw 只要是国外搜索引擎，比如bing Google yandex都是这些内容"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109450633959080029",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12682,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 6252
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T13:14:14.000Z",
+        "description": "i know from start",
+        "id": "1990408058997182464",
+        "is_identity_verified": false,
+        "location": "Seattle, WA",
+        "most_recent_tweet_id": "2109326619580207345",
+        "name": "2UcK3R",
+        "pinned_tweet_id": "2109317230483972423",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992573762575962112/7s_hc_TZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 203,
+          "like_count": 1105,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 222
+        },
+        "url": "",
+        "username": "ZuckerLee2778",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-27T09:04:31.000Z",
+        "description": "",
+        "id": "1883803174395674624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109289704147542285",
+        "name": "吊远曲",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015283375808839681/Fuwsm_8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 89,
+          "like_count": 41821,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 373
+        },
+        "url": "",
+        "username": "xjnpng56514",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-19T10:09:17.000Z",
+        "description": "专业梗图制作20年。",
+        "id": "1637395614055952384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109396775010463864",
+        "name": "芙宁娜娜💙(2号）",
+        "pinned_tweet_id": "2107906081288597956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637395614055952384/1787821976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034353403413815296/jobxBFGx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5985,
+          "following_count": 502,
+          "like_count": 1273,
+          "listed_count": 18,
+          "media_count": 454,
+          "tweet_count": 533
+        },
+        "url": "",
+        "username": "Furinanatw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

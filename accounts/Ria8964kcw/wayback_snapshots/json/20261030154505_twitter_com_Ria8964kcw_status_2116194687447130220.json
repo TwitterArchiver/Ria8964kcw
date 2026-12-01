@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2116194687447130220",
+    "created_at": "2026-10-30T15:45:05.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:45:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116194687447130220"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/delmundo60/sta…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/delmundo60/status/2116133205887897787",
+          "start": 12,
+          "url": "https://t.co/LbOYFYho17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116194687447130220",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116133205887897787",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "由宫胁咲良真实经历改编 https://t.co/LbOYFYho17"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 86262,
+        "height": 854,
+        "media_key": "13_2116133106185015296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116133106185015296/img/T8MIJuYqPDT8EE_Q.jpg",
+        "public_metrics": {
+          "view_count": 177672
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116133106185015296/vid/avc1/320x568/Yxf9ffGw-KwjIzVm.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116133106185015296/vid/avc1/480x854/8MJVF-Xxm0nmiGmb.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116133106185015296/pl/s74asDf73CXkQ8Qd.m3u8?tag=14&v=ff4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2116194687447130220",
+        "created_at": "2026-10-30T15:45:05.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:45:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116194687447130220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/delmundo60/sta…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/delmundo60/status/2116133205887897787",
+              "start": 12,
+              "url": "https://t.co/LbOYFYho17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116194687447130220",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116133205887897787",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "由宫胁咲良真实经历改编 https://t.co/LbOYFYho17"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116133106185015296"
+          ]
+        },
+        "author_id": "221174329",
+        "conversation_id": "2116133205887897787",
+        "created_at": "2026-10-30T11:40:46.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T12:40:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116133205887897787"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "抓奸"
+            },
+            {
+              "end": 40,
+              "start": 35,
+              "tag": "爸爸出轨"
+            },
+            {
+              "end": 46,
+              "start": 41,
+              "tag": "住家阿姨"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OqRTAp1myc",
+              "end": 70,
+              "expanded_url": "https://x.com/delmundo60/status/2116133205887897787/video/1",
+              "media_key": "13_2116133106185015296",
+              "start": 47,
+              "url": "https://t.co/OqRTAp1myc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116133205887897787",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116133106185015296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 165,
+          "impression_count": 210324,
+          "like_count": 482,
+          "quote_count": 2,
+          "reply_count": 76,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "抓奸抓到爸爸头上！老妈去世刚过百天他就和年轻阿姨睡同一被窝\n\n#抓奸 #爸爸出轨 #住家阿姨 https://t.co/OqRTAp1myc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "100%n20\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2116194687447130220",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 387,
+          "like_count": 13264,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 6700
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-11-29T23:14:26.000Z",
+        "description": "观看更多精彩内容请关注911爆料",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "911aa17.com",
+                "end": 23,
+                "expanded_url": "http://911aa17.com",
+                "start": 0,
+                "url": "https://t.co/RTBhQZ9rWl"
+              }
+            ]
+          }
+        },
+        "id": "221174329",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116133205887897787",
+        "name": "每天抓一抓 幸福千万家",
+        "pinned_tweet_id": "2116133205887897787",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108912094645272576/hYZxRM8u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 467,
+          "following_count": 6,
+          "like_count": 78,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 18
+        },
+        "url": "https://t.co/RTBhQZ9rWl",
+        "username": "delmundo60",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

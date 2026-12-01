@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2116814277965422911",
+    "created_at": "2026-11-01T11:39:02.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T12:39:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116857546120245649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1519632988815839233",
+          "start": 0,
+          "username": "Anagennisi_DP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116857546120245649",
+    "in_reply_to_user_id": "1519632988815839233",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116814277965422911",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anagennisi_DP 这个是社区戒毒才要这样吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2116814277965422911",
+        "created_at": "2026-11-01T11:39:02.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:39:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116857546120245649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1519632988815839233",
+              "start": 0,
+              "username": "Anagennisi_DP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116857546120245649",
+        "in_reply_to_user_id": "1519632988815839233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116814277965422911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anagennisi_DP 这个是社区戒毒才要这样吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1519632988815839233",
+        "conversation_id": "2116814277965422911",
+        "created_at": "2026-11-01T08:47:07.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T09:47:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116814277965422911"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116814277965422911",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 693,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "求助一下被晶晶上门之后有什么注意事项吗，。据说以后每月手机抽查，。出省要报备，但是笔录没做，应该只是批评教育。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "100%n20\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2116857546120245649",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 390,
+          "like_count": 13288,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 6717
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T11:02:03.000Z",
+        "description": "",
+        "id": "1519632988815839233",
+        "is_identity_verified": false,
+        "location": "？？？",
+        "most_recent_tweet_id": "2116848310644506748",
+        "name": "Anagennisi...",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519632988815839233/1792879864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 794,
+          "like_count": 5519,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 1128
+        },
+        "url": "",
+        "username": "Anagennisi_DP",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2115303415928791145",
+    "created_at": "2026-10-28T04:43:29.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T05:43:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115303415928791145"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kal12two/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/kal12two/status/2115283544880959777",
+          "start": 5,
+          "url": "https://t.co/dkxnwWBFnA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115303415928791145",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115283544880959777",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我嫉妒了 https://t.co/dkxnwWBFnA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2115283467135004672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVr_GynWsAA1vSi.jpg",
+        "width": 910
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2115303415928791145",
+        "created_at": "2026-10-28T04:43:29.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:43:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115303415928791145"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kal12two/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/kal12two/status/2115283544880959777",
+              "start": 5,
+              "url": "https://t.co/dkxnwWBFnA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115303415928791145",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115283544880959777",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我嫉妒了 https://t.co/dkxnwWBFnA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115283467135004672"
+          ]
+        },
+        "author_id": "1900605932901683200",
+        "conversation_id": "2115283544880959777",
+        "created_at": "2026-10-28T03:24:31.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:24:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115283544880959777"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m54Ya8G5YD",
+              "end": 42,
+              "expanded_url": "https://x.com/Kal12two/status/2115283544880959777/photo/1",
+              "media_key": "3_2115283467135004672",
+              "start": 19,
+              "url": "https://t.co/m54Ya8G5YD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115283544880959777",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115283467135004672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 281,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你上网看到这种低能回复你还想理他吗？ https://t.co/m54Ya8G5YD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2115303415928791145",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 384,
+          "like_count": 13242,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 6648
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-14T17:52:33.000Z",
+        "description": "",
+        "id": "1900605932901683200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115291161753461156",
+        "name": "幸福漂亮有钱人",
+        "pinned_tweet_id": "1938633908490240253",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1900605932901683200/1755433246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901648266447745024/Gfwl5GY9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 29,
+          "like_count": 13613,
+          "listed_count": 2,
+          "media_count": 337,
+          "tweet_count": 5071
+        },
+        "url": "",
+        "username": "Kal12two",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2114669526227042428",
+    "created_at": "2026-10-26T10:44:38.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114669526227042428"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wuerbangbang/s…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/wuerbangbang/status/2114549601403387973",
+          "start": 16,
+          "url": "https://t.co/k49CTnHkse"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114669526227042428",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114549601403387973",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我梦想就是在学校能学出这种作品 https://t.co/k49CTnHkse"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 577,
+        "media_key": "3_2114549583132958720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhjpHqXIAAC1LB.jpg",
+        "width": 600
+      },
+      {
+        "height": 600,
+        "media_key": "3_2114549587742461952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhjpY1WkAA5Lpp.jpg",
+        "width": 586
+      },
+      {
+        "height": 551,
+        "media_key": "3_2114549592226246656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhjppiXsAAxvza.jpg",
+        "width": 600
+      },
+      {
+        "height": 437,
+        "media_key": "3_2114549597456543745",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhjp9BXsAEigeW.jpg",
+        "width": 570
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2114669526227042428",
+        "created_at": "2026-10-26T10:44:38.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114669526227042428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wuerbangbang/s…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/wuerbangbang/status/2114549601403387973",
+              "start": 16,
+              "url": "https://t.co/k49CTnHkse"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114669526227042428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114549601403387973",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我梦想就是在学校能学出这种作品 https://t.co/k49CTnHkse"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114549583132958720",
+            "3_2114549587742461952",
+            "3_2114549592226246656",
+            "3_2114549597456543745"
+          ]
+        },
+        "author_id": "1677732423667445760",
+        "conversation_id": "2114549601403387973",
+        "created_at": "2026-10-26T02:48:06.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114549601403387973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4pNE8agWeX",
+              "end": 39,
+              "expanded_url": "https://x.com/wuerbangbang/status/2114549601403387973/photo/1",
+              "media_key": "3_2114549583132958720",
+              "start": 16,
+              "url": "https://t.co/4pNE8agWeX"
+            },
+            {
+              "display_url": "pic.x.com/4pNE8agWeX",
+              "end": 39,
+              "expanded_url": "https://x.com/wuerbangbang/status/2114549601403387973/photo/1",
+              "media_key": "3_2114549587742461952",
+              "start": 16,
+              "url": "https://t.co/4pNE8agWeX"
+            },
+            {
+              "display_url": "pic.x.com/4pNE8agWeX",
+              "end": 39,
+              "expanded_url": "https://x.com/wuerbangbang/status/2114549601403387973/photo/1",
+              "media_key": "3_2114549592226246656",
+              "start": 16,
+              "url": "https://t.co/4pNE8agWeX"
+            },
+            {
+              "display_url": "pic.x.com/4pNE8agWeX",
+              "end": 39,
+              "expanded_url": "https://x.com/wuerbangbang/status/2114549601403387973/photo/1",
+              "media_key": "3_2114549597456543745",
+              "start": 16,
+              "url": "https://t.co/4pNE8agWeX"
+            },
+            {
+              "display_url": "x.com/zhu0588/status…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/zhu0588/status/2114512827482591393",
+              "start": 40,
+              "url": "https://t.co/hWcVY1Wwrw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114549601403387973",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114549583132958720"
+          },
+          {
+            "media_key": "3_2114549587742461952"
+          },
+          {
+            "media_key": "3_2114549592226246656"
+          },
+          {
+            "media_key": "3_2114549597456543745"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 4303,
+          "like_count": 98,
+          "quote_count": 4,
+          "reply_count": 6,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114512827482591393",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "让人想起郜科的文革春宫画系列。 https://t.co/4pNE8agWeX https://t.co/hWcVY1Wwrw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2114669526227042428",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 379,
+          "like_count": 13174,
+          "listed_count": 0,
+          "media_count": 494,
+          "tweet_count": 6603
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-08T17:32:43.000Z",
+        "description": "北大中文本硕，苗族，民俗学博士，国博前馆员。文史艺术、书画篆刻、三俗烂梗、旅游爱好者。对世界有旺盛的探索欲，想多认识有趣的人🤒PhDing of folklore, graduated from @PKU1898, Miao,  lover of history, heritage, art & tour🪭🐾🏺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 98,
+                "username": "PKU1898"
+              }
+            ]
+          }
+        },
+        "id": "1677732423667445760",
+        "is_identity_verified": false,
+        "location": "跳回三界内，待在五行中。",
+        "most_recent_tweet_id": "2114648724567642609",
+        "name": "吴二棒",
+        "pinned_tweet_id": "2081742878100140191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677732423667445760/1761447059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010919161988595713/rE9mkr0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13669,
+          "following_count": 834,
+          "like_count": 29473,
+          "listed_count": 60,
+          "media_count": 3796,
+          "tweet_count": 12803
+        },
+        "url": "",
+        "username": "wuerbangbang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

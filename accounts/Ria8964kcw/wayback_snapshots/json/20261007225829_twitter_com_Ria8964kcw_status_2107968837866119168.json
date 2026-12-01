@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2107806347006038521",
+    "created_at": "2026-10-07T22:58:29.000Z",
+    "display_text_range": [
+      33,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T23:58:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107968837866119168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2064699214022754304",
+          "start": 0,
+          "username": "Sp00nfulOfSpell"
+        },
+        {
+          "end": 32,
+          "id": "2086838732741885952",
+          "start": 17,
+          "username": "Ididnothinglqz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107968837866119168",
+    "in_reply_to_user_id": "2064699214022754304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107843442529411584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sp00nfulOfSpell @Ididnothinglqz wdf这可能会死人"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107843442529411584].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107843442529411584",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107843442529411584"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2107806347006038521",
+        "created_at": "2026-10-07T22:58:29.000Z",
+        "display_text_range": [
+          33,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:58:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107968837866119168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2064699214022754304",
+              "start": 0,
+              "username": "Sp00nfulOfSpell"
+            },
+            {
+              "end": 32,
+              "id": "2086838732741885952",
+              "start": 17,
+              "username": "Ididnothinglqz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107968837866119168",
+        "in_reply_to_user_id": "2064699214022754304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107843442529411584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sp00nfulOfSpell @Ididnothinglqz wdf这可能会死人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2107968837866119168",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 362,
+          "like_count": 12418,
+          "listed_count": 0,
+          "media_count": 452,
+          "tweet_count": 6178
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T13:22:35.000Z",
+        "description": "小號\n請Fol這個主帳：@GoneAngels8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 12,
+                "username": "GoneAngels8964"
+              }
+            ]
+          }
+        },
+        "id": "2064699214022754304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2094456291523776703",
+        "name": "被厭惡者的哲學",
+        "pinned_tweet_id": "2103060739292582001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064699214022754304/1789782258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107398933597351936/mBcVLo-m_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 88,
+          "like_count": 1212,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 891
+        },
+        "url": "",
+        "username": "Sp00nfulOfSpell",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T15:39:27.000Z",
+        "description": "昵称源于操蚂蚁龙 \n原则上可以和所有人沟通\n间歇炒作间歇呢喃间歇魔人\n友左友右友跨友同友女权友基督教，你包容我我包容你，原则上不ban少ban，新注册号除外看黄号除外魔人除外\n前世前前世昵称撒旦子民",
+        "id": "2086838732741885952",
+        "is_identity_verified": false,
+        "location": "美国菏泽曹县",
+        "most_recent_tweet_id": "2107541529074307520",
+        "name": "蚂蚁操龙8964",
+        "pinned_tweet_id": "2092575887237480786",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086838732741885952/1786377026",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089708250635935744/H9CfsHhV_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 2878,
+          "following_count": 437,
+          "like_count": 13744,
+          "listed_count": 1,
+          "media_count": 349,
+          "tweet_count": 4261
+        },
+        "url": "",
+        "username": "Ididnothinglqz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2108373212367360387",
+    "created_at": "2026-10-09T02:59:49.000Z",
+    "display_text_range": [
+      7,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T03:59:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108391958624469357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1978032792383709184",
+          "start": 0,
+          "username": "Ih84F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108391958624469357",
+    "in_reply_to_user_id": "1978032792383709184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108373212367360387",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ih84F 民主国家医疗机构和保险有点人道主义关我们猪肝红屁事呀😹这个时候又荣誉共享了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2108373212367360387",
+        "created_at": "2026-10-09T02:59:49.000Z",
+        "display_text_range": [
+          7,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T03:59:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108391958624469357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1978032792383709184",
+              "start": 0,
+              "username": "Ih84F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108391958624469357",
+        "in_reply_to_user_id": "1978032792383709184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108373212367360387",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ih84F 民主国家医疗机构和保险有点人道主义关我们猪肝红屁事呀😹这个时候又荣誉共享了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1978032792383709184",
+        "conversation_id": "2108373212367360387",
+        "created_at": "2026-10-09T01:45:20.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T02:45:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108373212367360387"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/acshow_angelow…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/acshow_angelow/status/2108215703300145462",
+              "start": 50,
+              "url": "https://t.co/tWQ6XcsLDc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108373212367360387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 597,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108215703300145462",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真搞不懂了我活了二十年没感受到任何来自LGBT的任何福利，你们顺直男女到底觉得我们有啥特殊优待啊 https://t.co/tWQ6XcsLDc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2108391958624469357",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 363,
+          "like_count": 12504,
+          "listed_count": 0,
+          "media_count": 453,
+          "tweet_count": 6197
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-14T09:39:22.000Z",
+        "description": "Me and Cherry are so extreme",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "clubjt.jp/brand-site/sev…",
+                "end": 23,
+                "expanded_url": "https://www.clubjt.jp/brand-site/sevenstars/?utm_source=chatgpt.com",
+                "start": 0,
+                "url": "https://t.co/3dNh7bAgsD"
+              }
+            ]
+          }
+        },
+        "id": "1978032792383709184",
+        "is_identity_verified": false,
+        "location": "百家粉呀，主要属性是理智玉迷～",
+        "most_recent_tweet_id": "2108375495264096549",
+        "name": "溺れる飛べない鳥は水羽が必要",
+        "pinned_tweet_id": "2094463688745140600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978032792383709184/1788879601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107876694703194112/lI36aG06_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 835,
+          "following_count": 530,
+          "like_count": 41533,
+          "listed_count": 1,
+          "media_count": 268,
+          "tweet_count": 6890
+        },
+        "url": "https://t.co/3dNh7bAgsD",
+        "username": "Ih84F",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

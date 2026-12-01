@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2118303440518685126",
+    "created_at": "2026-11-05T11:24:31.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:24:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118303440518685126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1419531718818631687",
+          "start": 3,
+          "username": "Rajeshkumarkev6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118303440518685126",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116163144808874488",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @Rajeshkumarkev6: 真菌家族开派对🎉杜冷丁和液体迷魂药斗舞💃氟硝西泮当DJ🎧右美偷吃蛋糕🍰麦斯卡林U-47700抢麦🎤PCP哌替啶打碟🥁安定打气球放烟花🎆结果全被免疫系统轰出去了😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2118303440518685126",
+        "created_at": "2026-11-05T11:24:31.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:24:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118303440518685126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1419531718818631687",
+              "start": 3,
+              "username": "Rajeshkumarkev6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118303440518685126",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116163144808874488",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @Rajeshkumarkev6: 真菌家族开派对🎉杜冷丁和液体迷魂药斗舞💃氟硝西泮当DJ🎧右美偷吃蛋糕🍰麦斯卡林U-47700抢麦🎤PCP哌替啶打碟🥁安定打气球放烟花🎆结果全被免疫系统轰出去了😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1419531718818631687",
+        "conversation_id": "2116163144808874488",
+        "created_at": "2026-10-30T13:39:44.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T14:39:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116163144808874488"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116163144808874488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 83,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "真菌家族开派对🎉杜冷丁和液体迷魂药斗舞💃氟硝西泮当DJ🎧右美偷吃蛋糕🍰麦斯卡林U-47700抢麦🎤PCP哌替啶打碟🥁安定打气球放烟花🎆结果全被免疫系统轰出去了😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "明辨是非，独立思考\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 16,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2118303440518685126",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 394,
+          "like_count": 13329,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 6762
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-26T05:35:38.000Z",
+        "description": "https://t.co/ildtj26Cxt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mihuansc.com",
+                "end": 23,
+                "expanded_url": "http://mihuansc.com",
+                "start": 0,
+                "url": "https://t.co/ildtj26Cxt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mihuansc.com/card123.html",
+                "end": 23,
+                "expanded_url": "https://mihuansc.com/card123.html",
+                "start": 0,
+                "url": "https://t.co/OR2d8I1h4E"
+              }
+            ]
+          }
+        },
+        "id": "1419531718818631687",
+        "is_identity_verified": false,
+        "location": "🌏同城速达🔜",
+        "most_recent_tweet_id": "2116801323433877507",
+        "name": "Joseph Turner",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078046282866892800/PbmB1N1U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 15,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 105
+        },
+        "url": "https://t.co/OR2d8I1h4E",
+        "username": "Rajeshkumarkev6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

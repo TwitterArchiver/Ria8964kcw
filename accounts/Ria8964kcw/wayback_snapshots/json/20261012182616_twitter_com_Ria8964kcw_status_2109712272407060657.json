@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109712272407060657",
+    "created_at": "2026-10-12T18:26:16.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T19:26:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109712272407060657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1537009225716576257",
+          "start": 3,
+          "username": "JINPINGslutflop"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109712272407060657",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109449121744761274",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JINPINGslutflop: 这种大头会有人想吃吗 我想赚点零花钱｡ﾟﾟ(´□`｡)°ﾟ｡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109712272407060657",
+        "created_at": "2026-10-12T18:26:16.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T19:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109712272407060657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1537009225716576257",
+              "start": 3,
+              "username": "JINPINGslutflop"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109712272407060657",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109449121744761274",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JINPINGslutflop: 这种大头会有人想吃吗 我想赚点零花钱｡ﾟﾟ(´□`｡)°ﾟ｡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1537009225716576257",
+        "conversation_id": "2109449121744761274",
+        "created_at": "2026-10-12T01:00:36.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:00:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109449121744761274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JINPINGslutflo…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/JINPINGslutflop/status/2108923881964863766",
+              "start": 31,
+              "url": "https://t.co/Np5EeanPJY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109449121744761274",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 296,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108923881964863766",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这种大头会有人想吃吗 我想赚点零花钱｡ﾟﾟ(´□`｡)°ﾟ｡ https://t.co/Np5EeanPJY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109712272407060657",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12701,
+          "listed_count": 0,
+          "media_count": 461,
+          "tweet_count": 6277
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-15T09:49:00.000Z",
+        "description": "(°ロ°)AAA产品批发老咩\n高浓度DMC VN/新VN🔁❌ 我是泥塑公泥塑嬷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "archiveofourown.org/users/Mie_mie5…",
+                "end": 23,
+                "expanded_url": "https://archiveofourown.org/users/Mie_mie555/pseuds/Mie_mie555",
+                "start": 0,
+                "url": "https://t.co/MyLhgTMBYr"
+              }
+            ]
+          }
+        },
+        "id": "1537009225716576257",
+        "is_identity_verified": false,
+        "location": "咩之国",
+        "most_recent_tweet_id": "2109684176643629254",
+        "name": "烤鱿鱼之咩",
+        "pinned_tweet_id": "2108050049448198336",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1537009225716576257/1791730911",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085625514164224/WoWY6zbs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 963,
+          "following_count": 2376,
+          "like_count": 116754,
+          "listed_count": 3,
+          "media_count": 1675,
+          "tweet_count": 13941
+        },
+        "url": "https://t.co/MyLhgTMBYr",
+        "username": "JINPINGslutflop",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

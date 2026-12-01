@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2108776024788099551",
+    "created_at": "2026-10-11T20:46:22.000Z",
+    "display_text_range": [
+      18,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T21:46:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109385140120199623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1643934829514493952",
+          "start": 0,
+          "username": "nmudm1"
+        },
+        {
+          "end": 17,
+          "id": "2084896347480829952",
+          "start": 8,
+          "username": "sey90880"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109385140120199623",
+    "in_reply_to_user_id": "1643934829514493952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109056994711941265",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nmudm1 @sey90880 牛逼了你多高多重啊这得"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2108776024788099551",
+        "created_at": "2026-10-11T20:46:22.000Z",
+        "display_text_range": [
+          18,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T21:46:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109385140120199623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1643934829514493952",
+              "start": 0,
+              "username": "nmudm1"
+            },
+            {
+              "end": 17,
+              "id": "2084896347480829952",
+              "start": 8,
+              "username": "sey90880"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109385140120199623",
+        "in_reply_to_user_id": "1643934829514493952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109056994711941265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nmudm1 @sey90880 牛逼了你多高多重啊这得"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1643934829514493952",
+        "conversation_id": "2108776024788099551",
+        "created_at": "2026-10-10T23:02:26.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T00:02:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109056994711941265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2084896347480829952",
+              "start": 0,
+              "username": "sey90880"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109056994711941265",
+        "in_reply_to_user_id": "2084896347480829952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 321,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108776024788099551",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sey90880 50t刚好到第二高原"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109385140120199623",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 364,
+          "like_count": 12668,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 6246
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-06T11:13:08.000Z",
+        "description": "做个俗人，贪财好色",
+        "id": "1643934829514493952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109368090496819369",
+        "name": "工人阶级万岁",
+        "pinned_tweet_id": "2100557965644448025",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084951676944097280/pIWUhYKo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 37,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 415
+        },
+        "url": "",
+        "username": "nmudm1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T06:57:22.000Z",
+        "description": "前世@26suversider\n专注我的ky生活\n我不作了msk别封了\n🚪38TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "26suversider"
+              }
+            ]
+          }
+        },
+        "id": "2084896347480829952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109329735972958504",
+        "name": "孙笑川籍吧3.0",
+        "pinned_tweet_id": "2106030816140636468",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084896347480829952/1786681390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088119075470004225/nTWlYfi2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 70,
+          "like_count": 168,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 265
+        },
+        "url": "",
+        "username": "sey90880",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1848669739393929216"
+      ],
+      "media_source_tweet_id": [
+        "1848669796671365270"
+      ]
+    },
+    "author_id": "1741807657110147073",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2112810187845427634",
+    "created_at": "2026-10-21T07:36:17.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T08:36:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112810187845427634"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 14,
+          "tag": "shtwt"
+        },
+        {
+          "end": 26,
+          "start": 21,
+          "tag": "shtw"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1753556247058472962",
+          "start": 3,
+          "username": "boillnes"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J6daG9c1ZV",
+          "end": 50,
+          "expanded_url": "https://x.com/ilikecirrus/status/1848669796671365270/video/1",
+          "media_key": "7_1848669739393929216",
+          "start": 27,
+          "url": "https://t.co/J6daG9c1ZV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112810187845427634",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "7_1848669739393929216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1340
+    },
+    "referenced_tweets": [
+      {
+        "id": "1848669796671365270",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @boillnes: #shtwt #shtw https://t.co/J6daG9c1ZV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14800,
+        "height": 1208,
+        "media_key": "7_1848669739393929216",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1848669739393929216/pu/img/uCzOLycZ4vsxf0jy.jpg",
+        "public_metrics": {
+          "view_count": 34358
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1848669739393929216/pu/vid/avc1/320x536/g4puQ3odUq2cOa_o.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1848669739393929216/pu/vid/avc1/480x804/0M2xk1VYvykUoNxo.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1848669739393929216/pu/vid/avc1/720x1208/EMHAeOSa0qt1tmV1.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1848669739393929216/pu/pl/jI-6aoAhEwPpK9Il.m3u8?tag=12&v=d89"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1848669739393929216"
+          ],
+          "media_source_tweet_id": [
+            "1848669796671365270"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112810187845427634",
+        "created_at": "2026-10-21T07:36:17.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112810187845427634"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 14,
+              "tag": "shtwt"
+            },
+            {
+              "end": 26,
+              "start": 21,
+              "tag": "shtw"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1753556247058472962",
+              "start": 3,
+              "username": "boillnes"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J6daG9c1ZV",
+              "end": 50,
+              "expanded_url": "https://x.com/ilikecirrus/status/1848669796671365270/video/1",
+              "media_key": "7_1848669739393929216",
+              "start": 27,
+              "url": "https://t.co/J6daG9c1ZV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112810187845427634",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "7_1848669739393929216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1340
+        },
+        "referenced_tweets": [
+          {
+            "id": "1848669796671365270",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @boillnes: #shtwt #shtw https://t.co/J6daG9c1ZV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1848669739393929216"
+          ]
+        },
+        "author_id": "1753556247058472962",
+        "conversation_id": "1848669796671365270",
+        "created_at": "2024-10-22T10:16:40.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2024-10-22T11:16:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1848669796671365270"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "shtwt"
+            },
+            {
+              "end": 12,
+              "start": 7,
+              "tag": "shtw"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J6daG9c1ZV",
+              "end": 36,
+              "expanded_url": "https://x.com/ilikecirrus/status/1848669796671365270/video/1",
+              "media_key": "7_1848669739393929216",
+              "start": 13,
+              "url": "https://t.co/J6daG9c1ZV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1848669796671365270",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "7_1848669739393929216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1533,
+          "impression_count": 72936,
+          "like_count": 6020,
+          "quote_count": 44,
+          "reply_count": 48,
+          "retweet_count": 1340
+        },
+        "reply_settings": "everyone",
+        "text": "#shtwt #shtw https://t.co/J6daG9c1ZV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2112810187845427634",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 375,
+          "like_count": 12991,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 6455
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-02T23:10:35.000Z",
+        "description": "",
+        "id": "1753556247058472962",
+        "is_identity_verified": false,
+        "location": "confetti confetti confetti ",
+        "most_recent_tweet_id": "2089704392903491660",
+        "name": "iboi",
+        "pinned_tweet_id": "2041493076372267041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1753556247058472962/1775521517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041311312257630208/ap5ozr1d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10732,
+          "following_count": 54,
+          "like_count": 5450,
+          "listed_count": 11,
+          "media_count": 163,
+          "tweet_count": 1164
+        },
+        "url": "",
+        "username": "boillnes",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

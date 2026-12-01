@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2112421720464519629",
+    "created_at": "2026-10-20T05:52:39.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T06:52:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112421720464519629"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/miaoge86898/st…",
+          "end": 70,
+          "expanded_url": "https://twitter.com/miaoge86898/status/2112203096361484499",
+          "start": 47,
+          "url": "https://t.co/eZCIaBKSOv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112421720464519629",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112203096361484499",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我跟高中玩的最好的其实，都不怎么，非常深度的熟，就只是在高中无聊的环境各自找个伴各取所需了。 https://t.co/eZCIaBKSOv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2112421720464519629",
+        "created_at": "2026-10-20T05:52:39.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112421720464519629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/miaoge86898/st…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/miaoge86898/status/2112203096361484499",
+              "start": 47,
+              "url": "https://t.co/eZCIaBKSOv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112421720464519629",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112203096361484499",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我跟高中玩的最好的其实，都不怎么，非常深度的熟，就只是在高中无聊的环境各自找个伴各取所需了。 https://t.co/eZCIaBKSOv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865519193405222912",
+        "conversation_id": "2112203096361484499",
+        "created_at": "2026-10-19T15:23:55.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:23:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112203096361484499"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112203096361484499",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3988,
+          "like_count": 85,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "你再牛逼 你能忍住在大学不跟高中好朋友联系吗 你能忍住不流泪吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2112421720464519629",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 370,
+          "like_count": 12952,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 6435
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T22:10:20.000Z",
+        "description": "08女\n提问箱：https://t.co/Cp8n3VpCTb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/iii72998",
+                "end": 31,
+                "expanded_url": "https://ngl.link/iii72998",
+                "start": 8,
+                "url": "https://t.co/Cp8n3VpCTb"
+              }
+            ]
+          }
+        },
+        "id": "1865519193405222912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112395251919056977",
+        "name": "人类好无聊啊这个地球完蛋了。",
+        "pinned_tweet_id": "2106380011024568365",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111468618353643520/jpZhgz_A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1301,
+          "following_count": 24,
+          "like_count": 225,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 1066
+        },
+        "url": "",
+        "username": "MiaoGe86898",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2113633471239430567",
+    "created_at": "2026-10-23T14:07:43.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:07:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113633471239430567"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2066873427047395651",
+          "start": 15,
+          "url": "https://t.co/FXURoQWPpK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113633471239430567",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2066873427047395651",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我和ntx梦想流氓无产者生活 https://t.co/FXURoQWPpK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 686,
+        "media_key": "3_2066508067382886401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HK22I3HWAAEk4c9.jpg",
+        "width": 960
+      },
+      {
+        "height": 686,
+        "media_key": "3_2066508067429031936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HK22I3SWIAA3ebv.jpg",
+        "width": 960
+      },
+      {
+        "height": 686,
+        "media_key": "3_2066508067429076992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HK22I3SW0AAMqCM.jpg",
+        "width": 960
+      },
+      {
+        "height": 525,
+        "media_key": "3_2066508067454234624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HK22I3YWsAAyrtw.png",
+        "width": 875
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2113633471239430567",
+        "created_at": "2026-10-23T14:07:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:07:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113633471239430567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2066873427047395651",
+              "start": 15,
+              "url": "https://t.co/FXURoQWPpK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113633471239430567",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2066873427047395651",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我和ntx梦想流氓无产者生活 https://t.co/FXURoQWPpK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2066508067382886401",
+            "3_2066508067429031936",
+            "3_2066508067429076992",
+            "3_2066508067454234624"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2066873427047395651",
+        "created_at": "2026-06-16T13:20:00.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-06-16T14:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2066873427047395651"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TAeAzoa7xX",
+              "end": 139,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2066873427047395651/photo/1",
+              "media_key": "3_2066508067382886401",
+              "start": 116,
+              "url": "https://t.co/TAeAzoa7xX"
+            },
+            {
+              "display_url": "pic.x.com/TAeAzoa7xX",
+              "end": 139,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2066873427047395651/photo/1",
+              "media_key": "3_2066508067429031936",
+              "start": 116,
+              "url": "https://t.co/TAeAzoa7xX"
+            },
+            {
+              "display_url": "pic.x.com/TAeAzoa7xX",
+              "end": 139,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2066873427047395651/photo/1",
+              "media_key": "3_2066508067429076992",
+              "start": 116,
+              "url": "https://t.co/TAeAzoa7xX"
+            },
+            {
+              "display_url": "pic.x.com/TAeAzoa7xX",
+              "end": 139,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2066873427047395651/photo/1",
+              "media_key": "3_2066508067454234624",
+              "start": 116,
+              "url": "https://t.co/TAeAzoa7xX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2066873427047395651",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2066508067382886401"
+          },
+          {
+            "media_key": "3_2066508067429031936"
+          },
+          {
+            "media_key": "3_2066508067429076992"
+          },
+          {
+            "media_key": "3_2066508067454234624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "近日，《南方周末》刊发报道，记录了作者丛瑞安长期进入北京通州马驹桥零工市场打日结工的经历，揭示了日结劳动者的生存现状。\n报道称，马驹桥街头每天聚集大量等待招工的劳动者，有人将找不到工作称作“放假”，也有人坦言工作机会“经常没谱”。\n有采访者先后从事快递分拣、保安等工作。他形容快递分拣属于高强度重复劳动，“干一天要躺两天”，而保安岗位虽然门槛较低，但在临时工群体中也流传着“干保安会把人干废了”的说法。\n部分工厂车间内甚至看不到时钟，工人长期处于被催促和训斥的环境中。监工不断强调产量要求，使工人时刻处于紧张状态，“不知道骂的是不是自己”。\n相比长期工，日结工看似拥有随时离开的自由，但这种自由背后却伴随着中介抽成、岗位信息不透明、收入不稳定以及身体持续透支等问题。面对未来，不少工人的回答只是“先这样吧”，还有工友直言劝告：“别干日结，一旦进去就出不来了。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 87,
+          "impression_count": 347293,
+          "like_count": 379,
+          "quote_count": 2,
+          "reply_count": 33,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "近日，《南方周末》刊发报道，记录了作者丛瑞安长期进入北京通州马驹桥零工市场打日结工的经历，揭示了日结劳动者的生存现状。\n报道称，马驹桥街头每天聚集大量等待招工的劳动者，有人将找不到工作称作“放假”，也有人坦言工作机会“经常没谱”。 https://t.co/TAeAzoa7xX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2113633471239430567",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 272,
+          "following_count": 375,
+          "like_count": 13049,
+          "listed_count": 0,
+          "media_count": 488,
+          "tweet_count": 6512
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2113631540844412947",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272348,
+          "following_count": 1084,
+          "like_count": 10636,
+          "listed_count": 8929,
+          "media_count": 55647,
+          "tweet_count": 63031
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

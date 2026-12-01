@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2118649837378060320",
+    "created_at": "2026-11-06T10:20:58.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:20:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118649837378060320"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jiyupic/status…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/jiyupic/status/2118472005041218016",
+          "start": 8,
+          "url": "https://t.co/1BVVoe37Mw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118649837378060320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118472005041218016",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这娘们，真美！ https://t.co/1BVVoe37Mw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118471989581017089",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWZTDOWXcAE3HtJ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2118649837378060320",
+        "created_at": "2026-11-06T10:20:58.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118649837378060320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jiyupic/status…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/jiyupic/status/2118472005041218016",
+              "start": 8,
+              "url": "https://t.co/1BVVoe37Mw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118649837378060320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118472005041218016",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这娘们，真美！ https://t.co/1BVVoe37Mw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118471989581017089"
+          ]
+        },
+        "author_id": "1739337141631541249",
+        "conversation_id": "2118472005041218016",
+        "created_at": "2026-11-05T22:34:19.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T23:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118472005041218016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JruzDBouym",
+              "end": 23,
+              "expanded_url": "https://x.com/jiyupic/status/2118472005041218016/photo/1",
+              "media_key": "3_2118471989581017089",
+              "start": 0,
+              "url": "https://t.co/JruzDBouym"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118472005041218016",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118471989581017089"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 2913,
+          "like_count": 420,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JruzDBouym"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2118649837378060320",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 395,
+          "like_count": 13373,
+          "listed_count": 0,
+          "media_count": 506,
+          "tweet_count": 6784
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T17:27:55.000Z",
+        "description": "for kiiikiii’s leader #지유",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 25,
+                "start": 22,
+                "tag": "지유"
+              }
+            ]
+          }
+        },
+        "id": "1739337141631541249",
+        "is_identity_verified": false,
+        "location": "🫧= bubble · 🫐= berriz",
+        "most_recent_tweet_id": "2118474927313457638",
+        "name": "jiyu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739337141631541249/1784923659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105770827190849536/ZyGSHU-c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11855,
+          "following_count": 60,
+          "like_count": 8334,
+          "listed_count": 73,
+          "media_count": 2611,
+          "tweet_count": 3683
+        },
+        "url": "",
+        "username": "jiyupic",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

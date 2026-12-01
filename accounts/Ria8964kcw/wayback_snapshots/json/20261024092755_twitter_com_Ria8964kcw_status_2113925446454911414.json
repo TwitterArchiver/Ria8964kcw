@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2113925446454911414",
+    "created_at": "2026-10-24T09:27:55.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T10:27:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113925446454911414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ria8964kcw/sta…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/ria8964kcw/status/2083944690899165449",
+          "start": 21,
+          "url": "https://t.co/Kqj0EjssDc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113925446454911414",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2083944690899165449",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "女士们，先生们，朋友们，安宁，哈基米嘎！ https://t.co/Kqj0EjssDc"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10681,
+        "height": 1920,
+        "media_key": "13_2066180000265412608",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2066180000265412608/img/Q8NoBkn4znLBDlyo.jpg",
+        "public_metrics": {
+          "view_count": 11821
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2066180000265412608/vid/avc1/320x568/vXEKgXft7aA36W1R.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2066180000265412608/vid/avc1/720x1280/fgm3I4eS1MjfdVY7.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2066180000265412608/vid/avc1/1080x1920/B8SdHAQTuTqBfz8S.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2066180000265412608/vid/avc1/480x852/8bp7XqBiDjU36n1d.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2066180000265412608/pl/jpjcx1ab1Usaglso.m3u8?v=064"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2113925446454911414",
+        "created_at": "2026-10-24T09:27:55.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T10:27:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113925446454911414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ria8964kcw/sta…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/ria8964kcw/status/2083944690899165449",
+              "start": 21,
+              "url": "https://t.co/Kqj0EjssDc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113925446454911414",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2083944690899165449",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "女士们，先生们，朋友们，安宁，哈基米嘎！ https://t.co/Kqj0EjssDc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2066180000265412608"
+          ],
+          "media_source_tweet_id": [
+            "2066180348887622096"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "conversation_id": "2083944690899165449",
+        "created_at": "2026-08-02T15:55:06.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-02T16:55:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2083944690899165449"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FMEGEoXzJl",
+              "end": 36,
+              "expanded_url": "https://x.com/satireorcry1/status/2066180348887622096/video/1",
+              "media_key": "13_2066180000265412608",
+              "start": 13,
+              "url": "https://t.co/FMEGEoXzJl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2083944690899165449",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2066180000265412608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 245,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "能绷住的，我免费给你一次 https://t.co/FMEGEoXzJl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2113925446454911414",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 376,
+          "like_count": 13081,
+          "listed_count": 0,
+          "media_count": 488,
+          "tweet_count": 6539
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

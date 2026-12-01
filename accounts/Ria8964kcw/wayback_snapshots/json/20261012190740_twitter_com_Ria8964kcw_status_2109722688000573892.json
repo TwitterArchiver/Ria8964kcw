@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2109722688000573892",
+    "created_at": "2026-10-12T19:07:40.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T20:07:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109722688000573892"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ria8964kcw/sta…",
+          "end": 87,
+          "expanded_url": "https://twitter.com/ria8964kcw/status/2109684390825759146",
+          "start": 64,
+          "url": "https://t.co/qGFYNRevOe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109722688000573892",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109684390825759146",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哎哟我有个好美的设定，黄毛精神小姐姐碗碗香X地雷系挂壁女孩，然后我想泥塑和整肃混着写，因为我是个人妖我分不清男女是什么东西呀！ https://t.co/qGFYNRevOe"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109722688000573892",
+        "created_at": "2026-10-12T19:07:40.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:07:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109722688000573892"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ria8964kcw/sta…",
+              "end": 87,
+              "expanded_url": "https://twitter.com/ria8964kcw/status/2109684390825759146",
+              "start": 64,
+              "url": "https://t.co/qGFYNRevOe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109722688000573892",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109684390825759146",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哎哟我有个好美的设定，黄毛精神小姐姐碗碗香X地雷系挂壁女孩，然后我想泥塑和整肃混着写，因为我是个人妖我分不清男女是什么东西呀！ https://t.co/qGFYNRevOe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109684390825759146",
+        "created_at": "2026-10-12T16:35:29.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T17:25:45.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109681940274266584",
+          "2109684390825759146"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109684390825759146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 97,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本人即将开一篇新文，效果好完结了我就转到ao3去，属性羡澄，但我不虐李文静\n《od祖师》\n“魏婴！云深不知处不准嗑药！”\n“嘿嘿，愈美片，分你一盒！你就当作没看见我在od”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109722688000573892",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 364,
+          "like_count": 12702,
+          "listed_count": 0,
+          "media_count": 461,
+          "tweet_count": 6278
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

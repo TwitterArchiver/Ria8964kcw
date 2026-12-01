@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2115304451703738821",
+    "created_at": "2026-10-28T04:47:36.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T05:47:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115304451703738821"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/niina_sakura_/…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/niina_sakura_/status/2115272619373347173",
+          "start": 18,
+          "url": "https://t.co/zeO6uUfuOK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115304451703738821",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115272619373347173",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "姐妹你这条应该爆不然我感觉说不过去 https://t.co/zeO6uUfuOK"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2115304451703738821",
+        "created_at": "2026-10-28T04:47:36.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:47:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115304451703738821"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/niina_sakura_/…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/niina_sakura_/status/2115272619373347173",
+              "start": 18,
+              "url": "https://t.co/zeO6uUfuOK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115304451703738821",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115272619373347173",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "姐妹你这条应该爆不然我感觉说不过去 https://t.co/zeO6uUfuOK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1463858044282933254",
+        "conversation_id": "2115272619373347173",
+        "created_at": "2026-10-28T02:41:06.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115272619373347173"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115272619373347173",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 823,
+          "like_count": 22,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "班委，你妈虽死在妓院，但卖逼的精神是永存的！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2115304451703738821",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 384,
+          "like_count": 13242,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 6649
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-25T13:12:17.000Z",
+        "description": "老天爷你放过我这个心理疾病患者呗！@1e_chaechae",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 17,
+                "username": "1e_chaechae"
+              }
+            ]
+          }
+        },
+        "id": "1463858044282933254",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2115297764980772973",
+        "name": "用户0616",
+        "pinned_tweet_id": "1887434291271069881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1463858044282933254/1753080808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052050032988467200/njaKi1Bb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162,
+          "following_count": 215,
+          "like_count": 79014,
+          "listed_count": 1,
+          "media_count": 1288,
+          "tweet_count": 27936
+        },
+        "url": "",
+        "username": "NiiNa_Sakura_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

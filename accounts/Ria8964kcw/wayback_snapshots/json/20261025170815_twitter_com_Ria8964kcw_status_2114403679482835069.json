@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113916471566872576"
+      ],
+      "media_source_tweet_id": [
+        "2114046765989007790"
+      ]
+    },
+    "author_id": "1741807657110147073",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114403679482835069",
+    "created_at": "2026-10-25T17:08:15.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T18:08:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114403679482835069"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1647330882796023815",
+          "start": 3,
+          "username": "no_hygiene"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WwLxbm4D1x",
+          "end": 39,
+          "expanded_url": "https://x.com/no_hygiene/status/2114046765989007790/video/1",
+          "media_key": "13_2113916471566872576",
+          "start": 16,
+          "url": "https://t.co/WwLxbm4D1x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114403679482835069",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2113916471566872576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114046765989007790",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @no_hygiene: https://t.co/WwLxbm4D1x"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11220,
+        "height": 2000,
+        "media_key": "13_2113916471566872576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113916471566872576/img/qH3R_NozEk0lDk_Q.jpg",
+        "public_metrics": {
+          "view_count": 2279
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/vid/avc1/2000x2000/JWRLf3Fp8OWaUqdw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/vid/avc1/540x540/2RoOqn3Mkrdc2B1d.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/pl/LuMkCo9uabZgWMIk.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/vid/avc1/720x720/HqI3s200jYoJxRtB.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/vid/avc1/320x320/Ih5clg-245mNwuEh.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113916471566872576/vid/avc1/1080x1080/cpBixUzDUegxx3O-.mp4"
+          }
+        ],
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113916471566872576"
+          ],
+          "media_source_tweet_id": [
+            "2114046765989007790"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114403679482835069",
+        "created_at": "2026-10-25T17:08:15.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114403679482835069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1647330882796023815",
+              "start": 3,
+              "username": "no_hygiene"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WwLxbm4D1x",
+              "end": 39,
+              "expanded_url": "https://x.com/no_hygiene/status/2114046765989007790/video/1",
+              "media_key": "13_2113916471566872576",
+              "start": 16,
+              "url": "https://t.co/WwLxbm4D1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114403679482835069",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2113916471566872576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114046765989007790",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @no_hygiene: https://t.co/WwLxbm4D1x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113916471566872576"
+          ]
+        },
+        "author_id": "1647330882796023815",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114046765989007790",
+        "created_at": "2026-10-24T17:30:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114046765989007790"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WwLxbm4D1x",
+              "end": 23,
+              "expanded_url": "https://x.com/no_hygiene/status/2114046765989007790/video/1",
+              "media_key": "13_2113916471566872576",
+              "start": 0,
+              "url": "https://t.co/WwLxbm4D1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114046765989007790",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2113916471566872576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 7146,
+          "like_count": 428,
+          "quote_count": 6,
+          "reply_count": 2,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/WwLxbm4D1x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2114403679482835069",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 378,
+          "like_count": 13158,
+          "listed_count": 0,
+          "media_count": 494,
+          "tweet_count": 6590
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-15T20:07:48.000Z",
+        "description": "iamanangel.eth - nohygiene.eth\nhttps://t.co/amWSy5HGyx\nhttps://t.co/OIKnrySEb4",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "iamanangel.xyz",
+                "end": 54,
+                "expanded_url": "http://iamanangel.xyz",
+                "start": 31,
+                "url": "https://t.co/amWSy5HGyx"
+              },
+              {
+                "display_url": "objkt.com/@nohygiene",
+                "end": 78,
+                "expanded_url": "https://objkt.com/@nohygiene",
+                "start": 55,
+                "url": "https://t.co/OIKnrySEb4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "daily.xyz/artist/nohygie…",
+                "end": 23,
+                "expanded_url": "https://daily.xyz/artist/nohygiene",
+                "start": 0,
+                "url": "https://t.co/CUoQcw1DaS"
+              }
+            ]
+          }
+        },
+        "id": "1647330882796023815",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2114358972450808004",
+        "name": "nohygiene",
+        "pinned_tweet_id": "1868578719692157271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647330882796023815/1740322227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1689367390528679936/Qvxyis5T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9375,
+          "following_count": 1873,
+          "like_count": 72092,
+          "listed_count": 71,
+          "media_count": 4557,
+          "tweet_count": 43274
+        },
+        "url": "https://t.co/CUoQcw1DaS",
+        "username": "no_hygiene",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

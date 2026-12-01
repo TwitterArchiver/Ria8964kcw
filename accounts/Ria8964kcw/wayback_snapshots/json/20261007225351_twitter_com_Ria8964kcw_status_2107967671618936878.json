@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2107964264422195528",
+    "created_at": "2026-10-07T22:53:51.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T23:53:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107967671618936878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1961009347443761152",
+          "start": 0,
+          "username": "TaiSui1255"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107967671618936878",
+    "in_reply_to_user_id": "1961009347443761152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107964264422195528",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TaiSui1255 你你你你你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2107964197166575616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUD-RNNa8AASLfP.jpg",
+        "width": 3024
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2107964197229527041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUD-RNcbgAErMNq.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2107964264422195528",
+        "created_at": "2026-10-07T22:53:51.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107967671618936878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1961009347443761152",
+              "start": 0,
+              "username": "TaiSui1255"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107967671618936878",
+        "in_reply_to_user_id": "1961009347443761152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107964264422195528",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TaiSui1255 你你你你你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107964197166575616",
+            "3_2107964197229527041"
+          ]
+        },
+        "author_id": "1961009347443761152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107964264422195528",
+        "created_at": "2026-10-07T22:40:19.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:40:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107964264422195528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FMDQ0EdXK5",
+              "end": 36,
+              "expanded_url": "https://x.com/TaiSui1255/status/2107964264422195528/photo/1",
+              "media_key": "3_2107964197166575616",
+              "start": 13,
+              "url": "https://t.co/FMDQ0EdXK5"
+            },
+            {
+              "display_url": "pic.x.com/FMDQ0EdXK5",
+              "end": 36,
+              "expanded_url": "https://x.com/TaiSui1255/status/2107964264422195528/photo/1",
+              "media_key": "3_2107964197229527041",
+              "start": 13,
+              "url": "https://t.co/FMDQ0EdXK5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107964264422195528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107964197166575616"
+          },
+          {
+            "media_key": "3_2107964197229527041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一次赶在十月份用上新机 https://t.co/FMDQ0EdXK5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2107967671618936878",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 362,
+          "like_count": 12414,
+          "listed_count": 0,
+          "media_count": 452,
+          "tweet_count": 6177
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-28T10:14:33.000Z",
+        "description": "社交力为0 天使和我互关",
+        "id": "1961009347443761152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107964264422195528",
+        "name": "太岁",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095532503939620864/G4oTWwZq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 34,
+          "like_count": 3274,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 629
+        },
+        "url": "",
+        "username": "TaiSui1255",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

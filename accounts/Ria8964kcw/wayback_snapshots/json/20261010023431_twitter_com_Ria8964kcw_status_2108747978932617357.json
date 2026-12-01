@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2108428676794880268",
+    "created_at": "2026-10-10T02:34:31.000Z",
+    "display_text_range": [
+      38,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T03:34:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108747978932617357"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1869835945",
+          "start": 0,
+          "username": "fxckonami"
+        },
+        {
+          "end": 22,
+          "id": "2082626206373986304",
+          "start": 11,
+          "username": "Yasminemlc"
+        },
+        {
+          "end": 37,
+          "id": "2078779772361232385",
+          "start": 23,
+          "username": "gaochao17lngs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108747978932617357",
+    "in_reply_to_user_id": "1869835945",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108698158364839996",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fxckonami @Yasminemlc @gaochao17lngs 祝你全家都经历一遍，毕竟这根本不叫事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2108428676794880268",
+        "created_at": "2026-10-10T02:34:31.000Z",
+        "display_text_range": [
+          38,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T03:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108747978932617357"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1869835945",
+              "start": 0,
+              "username": "fxckonami"
+            },
+            {
+              "end": 22,
+              "id": "2082626206373986304",
+              "start": 11,
+              "username": "Yasminemlc"
+            },
+            {
+              "end": 37,
+              "id": "2078779772361232385",
+              "start": 23,
+              "username": "gaochao17lngs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108747978932617357",
+        "in_reply_to_user_id": "1869835945",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108698158364839996",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fxckonami @Yasminemlc @gaochao17lngs 祝你全家都经历一遍，毕竟这根本不叫事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869835945",
+        "conversation_id": "2108428676794880268",
+        "created_at": "2026-10-09T23:16:33.000Z",
+        "display_text_range": [
+          27,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T00:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108698158364839996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2082626206373986304",
+              "start": 0,
+              "username": "Yasminemlc"
+            },
+            {
+              "end": 26,
+              "id": "2078779772361232385",
+              "start": 12,
+              "username": "gaochao17lngs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108698158364839996",
+        "in_reply_to_user_id": "2082626206373986304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 309,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108576236133892158",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yasminemlc @gaochao17lngs 这根本不叫事…你举例举这种属于让外国人笑话了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2108747978932617357",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 364,
+          "like_count": 12574,
+          "listed_count": 0,
+          "media_count": 455,
+          "tweet_count": 6215
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-16T01:22:36.000Z",
+        "description": "",
+        "id": "1869835945",
+        "is_identity_verified": false,
+        "location": "Osaka-shi Kita-ku, Osaka",
+        "most_recent_tweet_id": "2108699717475688476",
+        "name": "ゼキス　マーキス",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032722967797575683/a3WJVjWl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 54,
+          "like_count": 11828,
+          "listed_count": 2,
+          "media_count": 29,
+          "tweet_count": 4434
+        },
+        "url": "",
+        "username": "fxckonami",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T00:37:57.000Z",
+        "description": "",
+        "id": "2082626206373986304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108579249711955981",
+        "name": "Yasmine",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082627111550849024/IGEAZKg0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 5,
+          "like_count": 1962,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 115
+        },
+        "url": "",
+        "username": "Yasminemlc",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者\n交流群https://t.co/ZTtn18UbDz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+QNp0D7aXg8diM…",
+                "end": 39,
+                "expanded_url": "https://t.me/+QNp0D7aXg8diM2E1",
+                "start": 16,
+                "url": "https://t.co/ZTtn18UbDz"
+              }
+            ]
+          }
+        },
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108747897751916636",
+        "name": "okaolu",
+        "pinned_tweet_id": "2104784094584573970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1790006022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2314,
+          "following_count": 1845,
+          "like_count": 342,
+          "listed_count": 3,
+          "media_count": 19,
+          "tweet_count": 1493
+        },
+        "url": "",
+        "username": "gaochao17lngs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

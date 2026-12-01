@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2115285475657412821",
+    "created_at": "2026-10-28T03:32:12.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:32:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115285475657412821"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rich201588/sta…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/rich201588/status/2114503356282818824",
+          "start": 9,
+          "url": "https://t.co/jGtV0WoyKa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115285475657412821",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114503356282818824",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的蒂凡妮你在哪 https://t.co/jGtV0WoyKa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 270652,
+        "height": 720,
+        "media_key": "13_2114503186266648576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114503186266648576/img/j_payQ4yU4NwOzxc.jpg",
+        "public_metrics": {
+          "view_count": 24928
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114503186266648576/vid/avc1/480x270/AFqEA6GnlsXtZS0C.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114503186266648576/vid/avc1/640x360/oJjP6RBeMAYRxP1M.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114503186266648576/vid/avc1/1280x720/LnuXZ9OFdic4Aldi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114503186266648576/pl/FsCkVjiYZgzHNpqX.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2115285475657412821",
+        "created_at": "2026-10-28T03:32:12.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115285475657412821"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rich201588/sta…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/rich201588/status/2114503356282818824",
+              "start": 9,
+              "url": "https://t.co/jGtV0WoyKa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115285475657412821",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114503356282818824",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的蒂凡妮你在哪 https://t.co/jGtV0WoyKa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114503186266648576"
+          ]
+        },
+        "author_id": "3336783988",
+        "conversation_id": "2114503356282818824",
+        "created_at": "2026-10-25T23:44:20.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T00:44:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114503356282818824"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H6W1dg7Shy",
+              "end": 51,
+              "expanded_url": "https://x.com/rich201588/status/2114503356282818824/video/1",
+              "media_key": "13_2114503186266648576",
+              "start": 28,
+              "url": "https://t.co/H6W1dg7Shy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114503356282818824",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114503186266648576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 18372,
+          "like_count": 257,
+          "quote_count": 4,
+          "reply_count": 7,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "35岁农村保安靠一个微笑，将26岁美国女硕士钓成了翘嘴 https://t.co/H6W1dg7Shy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2115285475657412821",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 383,
+          "like_count": 13241,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 6644
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-20T11:55:19.000Z",
+        "description": "一个亿小目标公司董事长\n一名持续在路上的创业者\n不谈空理论，只讲真实商业实战\n分享创业感悟、企业管理、行业干货\n以诚待人，踏实做事",
+        "id": "3336783988",
+        "is_identity_verified": true,
+        "location": "西安",
+        "most_recent_tweet_id": "2115281764742521095",
+        "name": "一个小目标的董事长 ​​​",
+        "pinned_tweet_id": "2083370986116988949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3336783988/1792059748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110677620308262913/2CzINDgn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6995,
+          "following_count": 1885,
+          "like_count": 616,
+          "listed_count": 10,
+          "media_count": 1060,
+          "tweet_count": 4574
+        },
+        "url": "",
+        "username": "rich201588",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

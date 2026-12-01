@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2107971957459456150",
+    "created_at": "2026-10-07T23:10:53.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T00:10:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107971957459456150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1134559601330872320",
+          "start": 3,
+          "username": "bamjjiball"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107971957459456150",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3194
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107628466002907461",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @bamjjiball: she is not the ABG/e-girl that these dorky ass Asian men want her to be, I'm cryingfnhjfjfjfgj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2107971957459456150",
+        "created_at": "2026-10-07T23:10:53.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T00:10:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107971957459456150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1134559601330872320",
+              "start": 3,
+              "username": "bamjjiball"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107971957459456150",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3194
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107628466002907461",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @bamjjiball: she is not the ABG/e-girl that these dorky ass Asian men want her to be, I'm cryingfnhjfjfjfgj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1134559601330872320",
+        "conversation_id": "2107628466002907461",
+        "created_at": "2026-10-07T00:25:58.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107628466002907461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kkurazzang/sta…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/kkurazzang/status/2107496073241768413",
+              "start": 95,
+              "url": "https://t.co/ddvqSC8CAN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107628466002907461",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7849,
+          "impression_count": 2645540,
+          "like_count": 75359,
+          "quote_count": 279,
+          "reply_count": 11,
+          "retweet_count": 3194
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107496073241768413",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "she is not the ABG/e-girl that these dorky ass Asian men want her to be, I'm cryingfnhjfjfjfgj https://t.co/ddvqSC8CAN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2107971957459456150",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 363,
+          "like_count": 12435,
+          "listed_count": 0,
+          "media_count": 452,
+          "tweet_count": 6186
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-31T20:37:42.000Z",
+        "description": "mainly Sab, bton, and dre6m | I also talk about my PhD classes | row!! 🇳🇴🇪🇬🇲🇽🇰🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/OQ1INjhhqCk",
+                "end": 23,
+                "expanded_url": "https://youtu.be/OQ1INjhhqCk",
+                "start": 0,
+                "url": "https://t.co/DFNNssrO8j"
+              }
+            ]
+          }
+        },
+        "id": "1134559601330872320",
+        "is_identity_verified": false,
+        "location": "21+ | minor/ot25 dni",
+        "most_recent_tweet_id": "2107965453134090271",
+        "name": "spider-bamjji . ꕤ ｡˚⋆ 🕷️🕸️",
+        "pinned_tweet_id": "1736172013335822563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1134559601330872320/1775848801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087218294155837440/_pGx2Elk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 97,
+          "like_count": 242642,
+          "listed_count": 1,
+          "media_count": 14897,
+          "tweet_count": 257156
+        },
+        "url": "https://t.co/DFNNssrO8j",
+        "username": "bamjjiball",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

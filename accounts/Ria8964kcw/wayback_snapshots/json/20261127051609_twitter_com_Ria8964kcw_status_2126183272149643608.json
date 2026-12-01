@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2126183272149643608",
+    "created_at": "2026-11-27T05:16:09.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:16:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126183272149643608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1923244213216608257",
+          "start": 3,
+          "username": "udgsima_cnm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126183272149643608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125873777187967289",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @udgsima_cnm: 我们中国人，操着中国逼，撸着中国管，看着中国片，卡着中国泡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2126183272149643608",
+        "created_at": "2026-11-27T05:16:09.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:16:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126183272149643608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1923244213216608257",
+              "start": 3,
+              "username": "udgsima_cnm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126183272149643608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125873777187967289",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @udgsima_cnm: 我们中国人，操着中国逼，撸着中国管，看着中国片，卡着中国泡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1923244213216608257",
+        "conversation_id": "2125873777187967289",
+        "created_at": "2026-11-26T08:46:19.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125873777187967289"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125873777187967289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 715,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们中国人，操着中国逼，撸着中国管，看着中国片，卡着中国泡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2126183272149643608",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 403,
+          "like_count": 13656,
+          "listed_count": 0,
+          "media_count": 512,
+          "tweet_count": 6896
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-16T05:08:59.000Z",
+        "description": "📮：udgsimacnm@proton.me\n彼女：@loRikkaVe\n匿名消息：https://t.co/tN8TanV2Ky",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 26,
+                "username": "loRikkaVe"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/dgsimacnm/bit",
+                "end": 65,
+                "expanded_url": "http://ngl.link/dgsimacnm/bit",
+                "start": 42,
+                "url": "https://t.co/tN8TanV2Ky"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "udgsimacnm.com",
+                "end": 23,
+                "expanded_url": "http://www.udgsimacnm.com",
+                "start": 0,
+                "url": "https://t.co/Xn9ReH5jLh"
+              }
+            ]
+          }
+        },
+        "id": "1923244213216608257",
+        "is_identity_verified": false,
+        "location": "Pyongyang，North Korea",
+        "most_recent_tweet_id": "2126148065295995062",
+        "name": "udg马斯克",
+        "pinned_tweet_id": "2120069867252650478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923244213216608257/1794199523",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106610422828920833/YlEmqFMQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 16,
+          "like_count": 344,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 115
+        },
+        "url": "https://t.co/Xn9ReH5jLh",
+        "username": "udgsima_cnm",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

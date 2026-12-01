@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2110265939258462591",
+    "created_at": "2026-10-15T08:56:40.000Z",
+    "display_text_range": [
+      36,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:56:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110656088777613574"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4602688993",
+          "start": 0,
+          "username": "zeroorez6154"
+        },
+        {
+          "end": 24,
+          "id": "1170702806073761793",
+          "start": 14,
+          "username": "ReelogicF"
+        },
+        {
+          "end": 35,
+          "id": "1863439189909618688",
+          "start": 25,
+          "username": "hsn8086xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110656088777613574",
+    "in_reply_to_user_id": "4602688993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110358013672612222",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zeroorez6154 @ReelogicF @hsn8086xe 西农就算了，日常被开除9籍"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2110265939258462591",
+        "created_at": "2026-10-15T08:56:40.000Z",
+        "display_text_range": [
+          36,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:56:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110656088777613574"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4602688993",
+              "start": 0,
+              "username": "zeroorez6154"
+            },
+            {
+              "end": 24,
+              "id": "1170702806073761793",
+              "start": 14,
+              "username": "ReelogicF"
+            },
+            {
+              "end": 35,
+              "id": "1863439189909618688",
+              "start": 25,
+              "username": "hsn8086xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110656088777613574",
+        "in_reply_to_user_id": "4602688993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110358013672612222",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zeroorez6154 @ReelogicF @hsn8086xe 西农就算了，日常被开除9籍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4602688993",
+        "conversation_id": "2110265939258462591",
+        "created_at": "2026-10-14T13:12:13.000Z",
+        "display_text_range": [
+          22,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:12:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110358013672612222"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1170702806073761793",
+              "start": 0,
+              "username": "ReelogicF"
+            },
+            {
+              "end": 21,
+              "id": "1863439189909618688",
+              "start": 11,
+              "username": "hsn8086xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110358013672612222",
+        "in_reply_to_user_id": "1170702806073761793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7480,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110351594588168553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ReelogicF @hsn8086xe 具体就不知道了，好歹进了个985"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2110656088777613574",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 362,
+          "like_count": 12813,
+          "listed_count": 0,
+          "media_count": 467,
+          "tweet_count": 6332
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-12-19T11:32:43.000Z",
+        "description": "123",
+        "id": "4602688993",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110358013672612222",
+        "name": "zeroooorez",
+        "pinned_tweet_id": "791291367741882368",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917781120835530752/dxz8Kvd5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 512,
+          "like_count": 4108,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 396
+        },
+        "url": "",
+        "username": "zeroorez6154",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-08T14:18:06.000Z",
+        "description": "Just another rather very ordinary person, yet breaking the Dimensional Wall! 打破次元壁！ 次元の壁さえ壊す！",
+        "id": "1170702806073761793",
+        "is_identity_verified": false,
+        "location": "Minato-ku, Tokyo",
+        "most_recent_tweet_id": "2110544716609765872",
+        "name": "爆ぜろリアル",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1170702806073761793/1711862258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774304653033017344/kYS9sMdM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 41,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 166
+        },
+        "url": "",
+        "username": "ReelogicF",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-12-02T04:25:11.000Z",
+        "description": "",
+        "id": "1863439189909618688",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2110624157801304560",
+        "name": "hsn.bot",
+        "pinned_tweet_id": "2100823651490894097",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100823574361817088/77RA33ps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37816,
+          "following_count": 359,
+          "like_count": 266,
+          "listed_count": 111,
+          "media_count": 19796,
+          "tweet_count": 19902
+        },
+        "url": "",
+        "username": "hsn8086xe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

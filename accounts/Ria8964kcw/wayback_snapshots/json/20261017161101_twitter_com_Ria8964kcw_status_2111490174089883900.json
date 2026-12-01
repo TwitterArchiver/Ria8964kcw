@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111490167295119360",
+        "3_2111490167274086401"
+      ]
+    },
+    "author_id": "1741807657110147073",
+    "conversation_id": "2111490174089883900",
+    "created_at": "2026-10-17T16:11:01.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:11:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111490174089883900"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/shTg5R1fS5",
+          "end": 27,
+          "expanded_url": "https://x.com/Ria8964kcw/status/2111490174089883900/photo/1",
+          "media_key": "3_2111490167295119360",
+          "start": 4,
+          "url": "https://t.co/shTg5R1fS5"
+        },
+        {
+          "display_url": "pic.x.com/shTg5R1fS5",
+          "end": 27,
+          "expanded_url": "https://x.com/Ria8964kcw/status/2111490174089883900/photo/1",
+          "media_key": "3_2111490167274086401",
+          "start": 4,
+          "url": "https://t.co/shTg5R1fS5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111490174089883900",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111490167295119360"
+      },
+      {
+        "media_key": "3_2111490167274086401"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "仅分享 https://t.co/shTg5R1fS5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111490167295119360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2FHrhbEAAZQ8k.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111490167274086401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2FHrcaIAEDj-l.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111490167295119360",
+            "3_2111490167274086401"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "conversation_id": "2111490174089883900",
+        "created_at": "2026-10-17T16:11:01.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:11:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111490174089883900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/shTg5R1fS5",
+              "end": 27,
+              "expanded_url": "https://x.com/Ria8964kcw/status/2111490174089883900/photo/1",
+              "media_key": "3_2111490167295119360",
+              "start": 4,
+              "url": "https://t.co/shTg5R1fS5"
+            },
+            {
+              "display_url": "pic.x.com/shTg5R1fS5",
+              "end": 27,
+              "expanded_url": "https://x.com/Ria8964kcw/status/2111490174089883900/photo/1",
+              "media_key": "3_2111490167274086401",
+              "start": 4,
+              "url": "https://t.co/shTg5R1fS5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111490174089883900",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111490167295119360"
+          },
+          {
+            "media_key": "3_2111490167274086401"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "仅分享 https://t.co/shTg5R1fS5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2111490174089883900",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 367,
+          "like_count": 12835,
+          "listed_count": 0,
+          "media_count": 476,
+          "tweet_count": 6390
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

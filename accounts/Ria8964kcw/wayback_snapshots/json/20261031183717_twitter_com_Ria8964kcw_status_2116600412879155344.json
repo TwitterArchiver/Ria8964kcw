@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2116600412879155344",
+    "created_at": "2026-10-31T18:37:17.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T19:37:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116600412879155344"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1618094837764591619",
+          "start": 3,
+          "username": "jnjinggn11"
+        },
+        {
+          "end": 23,
+          "id": "1322071338031276033",
+          "start": 16,
+          "username": "pvnevr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116600412879155344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116595815141835211",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jnjinggn11: @pvnevr 好好做鸡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2116600412879155344",
+        "created_at": "2026-10-31T18:37:17.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:37:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116600412879155344"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1618094837764591619",
+              "start": 3,
+              "username": "jnjinggn11"
+            },
+            {
+              "end": 23,
+              "id": "1322071338031276033",
+              "start": 16,
+              "username": "pvnevr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116600412879155344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116595815141835211",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jnjinggn11: @pvnevr 好好做鸡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1618094837764591619",
+        "conversation_id": "2116452035411554615",
+        "created_at": "2026-10-31T18:19:01.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:19:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116595815141835211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1322071338031276033",
+              "start": 0,
+              "username": "pvnevr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116595815141835211",
+        "in_reply_to_user_id": "1322071338031276033",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116452035411554615",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pvnevr 好好做鸡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "100%n20\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 14,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2116600412879155344",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 391,
+          "like_count": 13281,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 6715
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-25T03:54:15.000Z",
+        "description": "國語/English使用，日本語/Українська勉力學習中，立場比較鬆弛",
+        "id": "1618094837764591619",
+        "is_identity_verified": false,
+        "location": "Westland",
+        "most_recent_tweet_id": "2116595815141835211",
+        "name": "熟讀於心",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1618094837764591619/1736247949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999776725799211008/bTvU8W-S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 611,
+          "like_count": 4233,
+          "listed_count": 3,
+          "media_count": 385,
+          "tweet_count": 2354
+        },
+        "url": "",
+        "username": "jnjinggn11",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-30T07:02:30.000Z",
+        "description": "谢谢宝宝。不用理他，我很早之前就因为这个人发言太恶心所以屏蔽他了所以确实没看到这条哈哈哈哈。一个爱辱女的恨国党我都懒得给脸色，不是一路人。",
+        "id": "1322071338031276033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116597459552264450",
+        "name": "山东人",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116456007606075392/kpA1aB1L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 62,
+          "like_count": 182,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 513
+        },
+        "url": "",
+        "username": "pvnevr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

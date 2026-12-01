@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2119040394675777625",
+    "created_at": "2026-11-08T14:31:52.000Z",
+    "display_text_range": [
+      24,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:31:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119437752756584760"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2119034295969091584",
+          "start": 0,
+          "username": "wR6nM9xP2kT"
+        },
+        {
+          "end": 23,
+          "id": "2102204360327671809",
+          "start": 13,
+          "username": "4nVi2ge7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119437752756584760",
+    "in_reply_to_user_id": "2119034295969091584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119040394675777625",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wR6nM9xP2kT @4nVi2ge7Y 兔兔qwq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119040387025436672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhYAT1bgAAGX4W.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2119040394675777625",
+        "created_at": "2026-11-08T14:31:52.000Z",
+        "display_text_range": [
+          24,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119437752756584760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2119034295969091584",
+              "start": 0,
+              "username": "wR6nM9xP2kT"
+            },
+            {
+              "end": 23,
+              "id": "2102204360327671809",
+              "start": 13,
+              "username": "4nVi2ge7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119437752756584760",
+        "in_reply_to_user_id": "2119034295969091584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119040394675777625",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wR6nM9xP2kT @4nVi2ge7Y 兔兔qwq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119040387025436672"
+          ]
+        },
+        "author_id": "2119034295969091584",
+        "conversation_id": "2119040394675777625",
+        "created_at": "2026-11-07T12:12:54.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119040394675777625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102204360327671809",
+              "start": 2,
+              "username": "4nVi2ge7Y"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LK6uhuDr22",
+              "end": 96,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2119040394675777625/photo/1",
+              "media_key": "3_2119040387025436672",
+              "start": 73,
+              "url": "https://t.co/LK6uhuDr22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119040394675777625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119040387025436672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1459,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "大号@4nVi2ge7Y 被封了七天于是姑且先用这个账号啦～\n啊哈哈～这个账号是粉色主题的粉红兔喔♪♫\n互Fo们，我来噜(o^^o)\n咪西咪西！ https://t.co/LK6uhuDr22"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2119437752756584760",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 401,
+          "like_count": 13379,
+          "listed_count": 0,
+          "media_count": 507,
+          "tweet_count": 6794
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T11:49:56.000Z",
+        "description": "愛，愛，愛\n大号：@4nVi2ge7Y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "4nVi2ge7Y"
+              }
+            ]
+          }
+        },
+        "id": "2119034295969091584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119420533305696629",
+        "name": "mZ8wL4cX3vN",
+        "pinned_tweet_id": "2119040394675777625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119034295969091584/1794052834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119037048556539904/RUZg0tLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 51,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "wR6nM9xP2kT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118986949268754809",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 412,
+          "following_count": 390,
+          "like_count": 6544,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 1889
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

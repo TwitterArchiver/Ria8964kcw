@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "1638730448603074560",
+    "created_at": "2026-10-16T07:17:56.000Z",
+    "display_text_range": [
+      28,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:17:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110993629871518175"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1588980919913816064",
+          "start": 0,
+          "username": "Su_ZiQian"
+        },
+        {
+          "end": 27,
+          "id": "1535093048094232577",
+          "start": 11,
+          "username": "Stellar40626620"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110993629871518175",
+    "in_reply_to_user_id": "1588980919913816064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1639263240734617604",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Su_ZiQian @Stellar40626620 鲁美在沈阳。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "1638730448603074560",
+        "created_at": "2026-10-16T07:17:56.000Z",
+        "display_text_range": [
+          28,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:17:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110993629871518175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1588980919913816064",
+              "start": 0,
+              "username": "Su_ZiQian"
+            },
+            {
+              "end": 27,
+              "id": "1535093048094232577",
+              "start": 11,
+              "username": "Stellar40626620"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110993629871518175",
+        "in_reply_to_user_id": "1588980919913816064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1639263240734617604",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Su_ZiQian @Stellar40626620 鲁美在沈阳。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1588980919913816064",
+        "conversation_id": "1638730448603074560",
+        "created_at": "2023-03-24T13:49:47.000Z",
+        "display_text_range": [
+          34,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2023-03-24T14:19:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1639263240734617604"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1535093048094232577",
+              "start": 17,
+              "username": "Stellar40626620"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1639263240734617604",
+        "in_reply_to_user_id": "1267678296650641408",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 399,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1638786838147252224",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zRjegTlY1U1eKz3 @Stellar40626620 湖北这个应该叫鲁迅美术学院吧，改名了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2110993629871518175",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 362,
+          "like_count": 12852,
+          "listed_count": 0,
+          "media_count": 471,
+          "tweet_count": 6354
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-05T19:46:11.000Z",
+        "description": "Ban爷设备IP，哎嘿但爷又来了 菜鸟工程师，副业菜鸟画师 PowerChina员工 🇨🇳共产党预备党员 嘴炮王，别惹我，尤其是反华的智障，我就是要气死你，仅此而已",
+        "id": "1588980919913816064",
+        "is_identity_verified": false,
+        "location": "以色列",
+        "most_recent_tweet_id": "1644389259497832454",
+        "name": "子谦🇨🇳",
+        "pinned_tweet_id": "1590284892528865287",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1588980919913816064/1668972270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1642394891689897984/TpWzpyun_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 139,
+          "like_count": 137,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 352
+        },
+        "url": "",
+        "username": "Su_ZiQian",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-02T04:44:05.000Z",
+        "description": "东京十余载。交朋友。日本にいって十何年ぐらい、友達が欲しい。 抖音号：1116455744、",
+        "id": "1267678296650641408",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2106976014194950522",
+        "name": "龍",
+        "pinned_tweet_id": "1922657767925412312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1267678296650641408/1710165886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097971361729953792/wfK7pRV4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 7061,
+          "like_count": 5336,
+          "listed_count": 13,
+          "media_count": 3467,
+          "tweet_count": 17647
+        },
+        "url": "",
+        "username": "XxlonglongxX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-10T02:54:54.000Z",
+        "description": "Yishui County is located in the central and southern part of Shandong Province and the hinterland of Yimeng Mountains.",
+        "id": "1535093048094232577",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110903422878990758",
+        "name": "Love Yishui",
+        "pinned_tweet_id": "1761935749149274227",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761936210732392448/dUigEP9Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54539,
+          "following_count": 1582,
+          "like_count": 19816,
+          "listed_count": 67,
+          "media_count": 7349,
+          "tweet_count": 15444
+        },
+        "url": "",
+        "username": "Stellar40626620",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

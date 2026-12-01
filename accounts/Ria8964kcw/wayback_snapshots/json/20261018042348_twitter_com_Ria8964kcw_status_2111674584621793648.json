@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2111577820619325566",
+    "created_at": "2026-10-18T04:23:48.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:23:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111674584621793648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1937925047458664449",
+          "start": 0,
+          "username": "WiaAir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111674584621793648",
+    "in_reply_to_user_id": "1937925047458664449",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111577820619325566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WiaAir 补药睡着呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2111577820619325566",
+        "created_at": "2026-10-18T04:23:48.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:23:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111674584621793648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1937925047458664449",
+              "start": 0,
+              "username": "WiaAir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111674584621793648",
+        "in_reply_to_user_id": "1937925047458664449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111577820619325566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WiaAir 补药睡着呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1937925047458664449",
+        "conversation_id": "2111577820619325566",
+        "created_at": "2026-10-17T21:59:18.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T22:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111577820619325566"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111577820619325566",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "30t白兔，第一次吃，刚刚特别晕 整整50分钟 一直闭着眼睛似乎在轻度睡眠中但又微微清醒 一直动不了，很艰难 靠 有一点点抽搐现在话说不清 心率最低每分钟五十九次 大脑供氧有一点点不足 乱七八糟 我语句完全变得有点奇怪 呼吸有一点点累 这就是阿片类吗 还是解离ji好玩我打不了很好的字对不起"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2111674584621793648",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 364,
+          "like_count": 12853,
+          "listed_count": 0,
+          "media_count": 478,
+          "tweet_count": 6397
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-25T17:26:44.000Z",
+        "description": "可以叫我小寒或W！/生理心理女/INTP/自伤🔪/od💊/烟酒👌/脑残智障精神病/文艺消肿比/纯血铜仁钕/\n匿名提问：https://t.co/5QvclcWDDF\n1.0：@AirWiaAir\n🦋指路：ChillyWinter",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 87,
+                "username": "AirWiaAir"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/chilly_57586",
+                "end": 82,
+                "expanded_url": "https://ngl.link/chilly_57586",
+                "start": 59,
+                "url": "https://t.co/5QvclcWDDF"
+              }
+            ]
+          }
+        },
+        "id": "1937925047458664449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111578244873105909",
+        "name": "小寒2.00000",
+        "pinned_tweet_id": "2103411386990968971",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937925047458664449/1786469368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061314473768718337/LusnPfoj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 226,
+          "like_count": 868,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "WiaAir",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

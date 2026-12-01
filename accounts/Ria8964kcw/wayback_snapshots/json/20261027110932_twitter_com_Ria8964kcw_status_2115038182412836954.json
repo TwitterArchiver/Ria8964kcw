@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2114971761095671886",
+    "created_at": "2026-10-27T11:09:32.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:09:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115038182412836954"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1669219192757968896",
+          "start": 0,
+          "username": "raozihua112863"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115038182412836954",
+    "in_reply_to_user_id": "1669219192757968896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114971761095671886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@raozihua112863 你别串了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2114971761095671886",
+        "created_at": "2026-10-27T11:09:32.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:09:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115038182412836954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1669219192757968896",
+              "start": 0,
+              "username": "raozihua112863"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115038182412836954",
+        "in_reply_to_user_id": "1669219192757968896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114971761095671886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@raozihua112863 你别串了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669219192757968896",
+        "conversation_id": "2114971761095671886",
+        "created_at": "2026-10-27T06:45:36.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:45:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114971761095671886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114971761095671886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "性少数支持川普真的很奇怪吗当然我不是说我自己"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2115038182412836954",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114781688039653376/_w2v0Bpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 380,
+          "like_count": 13218,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 6624
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-15T05:44:31.000Z",
+        "description": "Any pronoun/Disgusting right-wing transgender/Anarchist capitalism/Anti-communism/Anti-fascism/From China\n任何代词/令人作呕的右翼跨性别者/ 无政府资本主义/反共产/反法西斯",
+        "id": "1669219192757968896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114983695291482463",
+        "name": "bubu 南蛮斯坦🐍🚁💛🖤🏳️‍🌈🏳️‍⚧️🏴‍☠️",
+        "pinned_tweet_id": "2042623280310555013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669219192757968896/1775910990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063950361896042496/lMKJnRX5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 167,
+          "following_count": 593,
+          "like_count": 221,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 1126
+        },
+        "url": "",
+        "username": "raozihua112863",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

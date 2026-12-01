@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110043593926901761"
+      ]
+    },
+    "author_id": "1741807657110147073",
+    "conversation_id": "2110043602609213921",
+    "created_at": "2026-10-13T16:22:52.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T17:22:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110043602609213921"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ukmton8MmK",
+          "end": 114,
+          "expanded_url": "https://x.com/Ria8964kcw/status/2110043602609213921/photo/1",
+          "media_key": "3_2110043593926901761",
+          "start": 91,
+          "url": "https://t.co/ukmton8MmK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110043602609213921",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110043593926901761"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我高中同学经常对我的手有一种奇怪的反应，我高中为了看时间戴了个小米手环，当时穿了件黑色短袖，我同学说我戴这个好恶心，我也有点这种感觉，我自己感觉是像八字胡寸头黑方框眼镜做题蛆的手。 https://t.co/ukmton8MmK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110043593926901761",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhheByaAAE1EHM.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110043593926901761"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "conversation_id": "2110043602609213921",
+        "created_at": "2026-10-13T16:22:52.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:22:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110043602609213921"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ukmton8MmK",
+              "end": 114,
+              "expanded_url": "https://x.com/Ria8964kcw/status/2110043602609213921/photo/1",
+              "media_key": "3_2110043593926901761",
+              "start": 91,
+              "url": "https://t.co/ukmton8MmK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110043602609213921",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110043593926901761"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我高中同学经常对我的手有一种奇怪的反应，我高中为了看时间戴了个小米手环，当时穿了件黑色短袖，我同学说我戴这个好恶心，我也有点这种感觉，我自己感觉是像八字胡寸头黑方框眼镜做题蛆的手。 https://t.co/ukmton8MmK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2110043602609213921",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 363,
+          "like_count": 12735,
+          "listed_count": 0,
+          "media_count": 463,
+          "tweet_count": 6291
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2125933684494938505",
+    "created_at": "2026-11-26T12:44:22.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T13:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125933684494938505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1483709088475193346",
+          "start": 3,
+          "username": "Schnappiyyy"
+        },
+        {
+          "end": 30,
+          "id": "1904910106741137410",
+          "start": 17,
+          "username": "dressed2kil1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125933684494938505",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125816849216819709",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Schnappiyyy: @dressed2kil1 中国男性请放弃以下几个人设：\n第一，我是有本事的坏男人啊。我的性格实在恶劣，但我有钱、有地位、有资源，所以说我可以为所欲为，所有女人都会原谅我，甚至还要怪自己不够包容。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2125933684494938505",
+        "created_at": "2026-11-26T12:44:22.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125933684494938505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1483709088475193346",
+              "start": 3,
+              "username": "Schnappiyyy"
+            },
+            {
+              "end": 30,
+              "id": "1904910106741137410",
+              "start": 17,
+              "username": "dressed2kil1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125933684494938505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125816849216819709",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Schnappiyyy: @dressed2kil1 中国男性请放弃以下几个人设：\n第一，我是有本事的坏男人啊。我的性格实在恶劣，但我有钱、有地位、有资源，所以说我可以为所欲为，所有女人都会原谅我，甚至还要怪自己不够包容。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1483709088475193346",
+        "conversation_id": "2125808003068862752",
+        "created_at": "2026-11-26T05:00:07.000Z",
+        "display_text_range": [
+          14,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125816849216819709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1904910106741137410",
+              "start": 0,
+              "username": "dressed2kil1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125816849216819709",
+        "in_reply_to_user_id": "1904910106741137410",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "中国男性请放弃以下几个人设：\n第一，我是有本事的坏男人啊。我的性格实在恶劣，但我有钱、有地位、有资源，所以说我可以为所欲为，所有女人都会原谅我，甚至还要怪自己不够包容。\n第二，我是天生好命的中心人物，全世界都该围着我转。父母的骄傲、兄弟的领袖、女朋友的“爸爸”和主人，情绪价值、家务、生育、经济压力全让别人扛，我只负责“担当”和“最终决策”。\n第三，我是绝望的直男，心理上接受不了独立女性，生理上接受不了任何性别议题。看到优秀女性就要说“太强势了，男人活得没尊严”；看到温柔顺从的女性就要说“这才是好女人，现在的女人都被洗脑了”。\n以上几种思维本质上都是自我神化、责任外移、幼态特权化，放弃内归因，放弃自我成长，以为性别、资源和传统默认的优势就是免死金牌，分不清主次要矛盾，用表浅的、外化的“男性身份”和“供养者”叙事来掩盖自己能力、情绪管理和关系建设上的不足。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4443,
+          "like_count": 190,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125808003068862752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dressed2kil1 中国男性请放弃以下几个人设：\n第一，我是有本事的坏男人啊。我的性格实在恶劣，但我有钱、有地位、有资源，所以说我可以为所欲为，所有女人都会原谅我，甚至还要怪自己不够包容。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2125933684494938505",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 402,
+          "like_count": 13626,
+          "listed_count": 0,
+          "media_count": 512,
+          "tweet_count": 6894
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-19T07:53:20.000Z",
+        "description": "Ich bin Schnappi, das kleine Krokodil",
+        "id": "1483709088475193346",
+        "is_identity_verified": false,
+        "location": "Germantown, MD",
+        "most_recent_tweet_id": "2125931725041836147",
+        "name": "Schnappi",
+        "pinned_tweet_id": "2125808274025123884",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1483709088475193346/1652925597",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111119778484281344/iGhQpilX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 78,
+          "like_count": 11720,
+          "listed_count": 8,
+          "media_count": 43,
+          "tweet_count": 2108
+        },
+        "url": "",
+        "username": "Schnappiyyy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-26T14:55:49.000Z",
+        "description": "05年大学生 27swter\n记录 AI、赚钱副业、英语与个人成长\n练习表达能力的账号\n回帖里的我才是真正的我",
+        "id": "1904910106741137410",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125931010785448253",
+        "name": "麦小鼠",
+        "pinned_tweet_id": "2125808003068862752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904910106741137410/1772988694",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107834865098084352/v31ox1zU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4865,
+          "following_count": 3928,
+          "like_count": 28309,
+          "listed_count": 7,
+          "media_count": 322,
+          "tweet_count": 25905
+        },
+        "url": "",
+        "username": "dressed2kil1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

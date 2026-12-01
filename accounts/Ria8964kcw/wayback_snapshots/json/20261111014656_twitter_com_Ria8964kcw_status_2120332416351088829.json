@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2120219630535159916",
+    "created_at": "2026-11-11T01:46:56.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T02:46:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120332416351088829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2030459124555907072",
+          "start": 0,
+          "username": "2778Guillaume"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120332416351088829",
+    "in_reply_to_user_id": "2030459124555907072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120219630535159916",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2778Guillaume 爱你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 998,
+        "media_key": "3_2120219609060294656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyIgEPbQAApqA4.jpg",
+        "width": 749
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2120219621735489536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyIgzdbYAAXCrU.jpg",
+        "width": 1654
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2120219630535159916",
+        "created_at": "2026-11-11T01:46:56.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:46:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120332416351088829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2030459124555907072",
+              "start": 0,
+              "username": "2778Guillaume"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120332416351088829",
+        "in_reply_to_user_id": "2030459124555907072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120219630535159916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2778Guillaume 爱你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120219609060294656",
+            "3_2120219621735489536"
+          ]
+        },
+        "author_id": "2030459124555907072",
+        "conversation_id": "2120219630535159916",
+        "created_at": "2026-11-10T18:18:46.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:18:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120219630535159916"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qtcEXiUZlo",
+              "end": 163,
+              "expanded_url": "https://x.com/2778Guillaume/status/2120219630535159916/photo/1",
+              "media_key": "3_2120219609060294656",
+              "start": 140,
+              "url": "https://t.co/qtcEXiUZlo"
+            },
+            {
+              "display_url": "pic.x.com/qtcEXiUZlo",
+              "end": 163,
+              "expanded_url": "https://x.com/2778Guillaume/status/2120219630535159916/photo/1",
+              "media_key": "3_2120219621735489536",
+              "start": 140,
+              "url": "https://t.co/qtcEXiUZlo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120219630535159916",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120219609060294656"
+          },
+          {
+            "media_key": "3_2120219621735489536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 206,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个账号似乎惹出了太多是非，树了太多敌人，我不知道还有多少人对少人对我侧目而视\n说实话在旁人的角度我也该说句骂得好，可惜我就是惹出是非或者卷入是非的人，这样的是非也不可能淡推或者退推就能理明的，更何况现生里有更多的是非，孤僻者有孤僻者的无援，喧嚣者有喧嚣者的荒凉，只愿能一躺了事 https://t.co/qtcEXiUZlo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "🚪45\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM5iMJ"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2120332416351088829",
+        "name": "婊子面庞天使心",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1792235821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118410666793123840/QOauIrrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 403,
+          "like_count": 13442,
+          "listed_count": 0,
+          "media_count": 507,
+          "tweet_count": 6815
+        },
+        "url": "https://t.co/kiiEbM5iMJ",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-08T01:42:41.000Z",
+        "description": "欲渡舟无楫",
+        "id": "2030459124555907072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120228298567680287",
+        "name": "平抑",
+        "pinned_tweet_id": "2090379022249476497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030459124555907072/1772934330",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080639163272228865/d0LK_Mhv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 760,
+          "following_count": 304,
+          "like_count": 18850,
+          "listed_count": 2,
+          "media_count": 50,
+          "tweet_count": 1595
+        },
+        "url": "",
+        "username": "2778Guillaume",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

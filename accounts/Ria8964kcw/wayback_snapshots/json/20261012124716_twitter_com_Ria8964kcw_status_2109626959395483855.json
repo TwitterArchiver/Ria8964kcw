@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2028336598069448935",
+    "created_at": "2026-10-12T12:47:16.000Z",
+    "display_text_range": [
+      25,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T13:47:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109626959395483855"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1448206950903255040",
+          "start": 0,
+          "username": "_Shikieiki"
+        },
+        {
+          "end": 24,
+          "id": "2752103245",
+          "start": 12,
+          "username": "121212098hg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109626959395483855",
+    "in_reply_to_user_id": "1448206950903255040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2028364988424028412",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Shikieiki @121212098hg 好家伙我跟你们反着来、我吃愈美这么多t一点恶心都没有，我普瑞6t用前只喝了点饮料和水就上吐下泻很疯狂还动弹不得很难受"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2028336598069448935",
+        "created_at": "2026-10-12T12:47:16.000Z",
+        "display_text_range": [
+          25,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:47:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109626959395483855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1448206950903255040",
+              "start": 0,
+              "username": "_Shikieiki"
+            },
+            {
+              "end": 24,
+              "id": "2752103245",
+              "start": 12,
+              "username": "121212098hg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109626959395483855",
+        "in_reply_to_user_id": "1448206950903255040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2028364988424028412",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Shikieiki @121212098hg 好家伙我跟你们反着来、我吃愈美这么多t一点恶心都没有，我普瑞6t用前只喝了点饮料和水就上吐下泻很疯狂还动弹不得很难受"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2028336598069448935",
+        "created_at": "2026-03-02T07:01:13.000Z",
+        "display_text_range": [
+          13,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-03-02T08:01:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2028364988424028412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2752103245",
+              "start": 0,
+              "username": "121212098hg"
+            }
+          ],
+          "urls": [
+            {
+              "description": "FreeODwiki是一个开源项目，旨在让每一位ODer都能有效地获取和分享有关Overdose和精神活性物质的信息，并在减少上述事物对ODer造成的伤害的同时，为上述事物提供一个独特的视角。",
+              "display_url": "freeodwiki.org/%E8%8D%AF%E7%8…",
+              "end": 72,
+              "expanded_url": "https://freeodwiki.org/%E8%8D%AF%E7%89%A9/%E5%8F%B3%E7%BE%8E%E6%B2%99%E8%8A%AC.html",
+              "start": 49,
+              "status": 200,
+              "title": "右美沙芬 - FreeODwiki——可自由编辑的开源Overdose百科",
+              "unwound_url": "https://freeodwiki.org/%E8%8D%AF%E7%89%A9/%E5%8F%B3%E7%BE%8E%E6%B2%99%E8%8A%AC.html",
+              "url": "https://t.co/an2VbxDqaQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2028364988424028412",
+        "in_reply_to_user_id": "2752103245",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 600,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2028361746063536328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@121212098hg 和普瑞巴林的差别很大很大 可以看这边的描述 第一次的话12-16t即可\nhttps://t.co/an2VbxDqaQ\n可能需要止吐药 昂丹司琼或者多潘立酮 2t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2109626959395483855",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091943601358196737/w0bOqK5t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 365,
+          "like_count": 12685,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 6255
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女 就是会实现梦想和希望的\n所以请你笑一下吧\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 31,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2109515361527926816",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1195,
+          "following_count": 965,
+          "like_count": 28613,
+          "listed_count": 0,
+          "media_count": 499,
+          "tweet_count": 4402
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-21T12:57:11.000Z",
+        "description": "",
+        "id": "2752103245",
+        "is_identity_verified": false,
+        "location": "Americana, Brasil",
+        "most_recent_tweet_id": "2038553813448335827",
+        "name": "Gavin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2752103245/1536572375",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1867120440704892928/Wv0J6z75_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 772,
+          "like_count": 3830,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "121212098hg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

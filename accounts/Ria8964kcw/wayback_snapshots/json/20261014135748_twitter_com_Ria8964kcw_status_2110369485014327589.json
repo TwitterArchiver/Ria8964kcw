@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1741807657110147073",
+    "conversation_id": "2110369485014327589",
+    "created_at": "2026-10-14T13:57:48.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T14:57:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110369485014327589"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ria8964kcw/sta…",
+          "end": 100,
+          "expanded_url": "https://twitter.com/ria8964kcw/status/2109985023462092924",
+          "start": 77,
+          "url": "https://t.co/6yDtrHS340"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110369485014327589",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "抱歉今天去买美美片了白天没更\n书接上回好吧\n  江枫眠听到虞紫鸢把这两个魔丸送到监家开的机构里去也是舒服了，这次应该可以让他俩好好学习，别天天祸害社会了\n  羡澄二人听闻要出发去监家读书也是内心里美瞳滑片了无数次，为了做好准备，两个人轮流去药店里大肆采购dxm，还拿着江厌离的身份证去开普瑞，两个人采购了整整一篮子的药塞到行李箱里去，魏无羡心里想着这下终于舒心了，虽然不能在学校里夭夭打锣打摆子了，但好歹也能天天od挂壁！\n  被送进去之后，魏无羡的过的改装九号是再也见不到了，想当年天天和江澄凌晨出去翘头舒服的不得了，我写累了，等下凌晨再编辑，"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109985023462092924",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "抱歉今天去买美美片了白天没更\n书接上回好吧\n  江枫眠听到虞紫鸢把这两个魔丸送到监家开的机构里去也是舒服了，这次应该可以让他俩好好学习，别天天祸害社会了 https://t.co/6yDtrHS340"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2110369485014327589",
+        "created_at": "2026-10-14T13:57:48.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:57:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110369485014327589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ria8964kcw/sta…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/ria8964kcw/status/2109985023462092924",
+              "start": 77,
+              "url": "https://t.co/6yDtrHS340"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110369485014327589",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "抱歉今天去买美美片了白天没更\n书接上回好吧\n  江枫眠听到虞紫鸢把这两个魔丸送到监家开的机构里去也是舒服了，这次应该可以让他俩好好学习，别天天祸害社会了\n  羡澄二人听闻要出发去监家读书也是内心里美瞳滑片了无数次，为了做好准备，两个人轮流去药店里大肆采购dxm，还拿着江厌离的身份证去开普瑞，两个人采购了整整一篮子的药塞到行李箱里去，魏无羡心里想着这下终于舒心了，虽然不能在学校里夭夭打锣打摆子了，但好歹也能天天od挂壁！\n  被送进去之后，魏无羡的过的改装九号是再也见不到了，想当年天天和江澄凌晨出去翘头舒服的不得了，我写累了，等下凌晨再编辑，"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109985023462092924",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "抱歉今天去买美美片了白天没更\n书接上回好吧\n  江枫眠听到虞紫鸢把这两个魔丸送到监家开的机构里去也是舒服了，这次应该可以让他俩好好学习，别天天祸害社会了 https://t.co/6yDtrHS340"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1741807657110147073",
+        "conversation_id": "2109985023462092924",
+        "created_at": "2026-10-13T12:30:05.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109985023462092924"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109985023462092924",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "《od祖师》\n背景现代高中生，羡澄不拆不逆，笔者有性别认知障碍不知道羡澄两人男的女的\n\n第一节 初o未耐受，小体重大药效，俩oder大闹云深不知处\n\n  蓝家开了一家全托住宿补习机构，叫云深不知处，这个屌名字一看就知道是蓝启仁这个老古板起的。虞紫鸢恨铁不成钢的立刻就把江澄和魏无羡往里面送。\n  怎么会有生物妈给自己俩孩子送进去这种地方？\n虞紫鸢身为经典老中宝妈面对这两个不学无术的魔丸必须安排进去\n  因为啊这个魏无羡平日里一三六开个九号在校门口骚扰女同学，二四五带着江澄在厕所教聂怀桑怎么过肺，有一次几个人正抽着呢结果刚好撞到蓝启仁在隔间里撒尿，结果就是告家长加回家反省七天，气的虞紫鸢脸都气的和衣服一样紫了\n  江澄倒还好，顶多跟魏无羡有点不良嗜好，不过最近倒是迷上了东瀛的神秘文化，拿零花钱买了不少日本鬼子的衣服，渐渐的也开始不穿短袖了，笔袋里好几把修眉刀，虞紫鸢心想江澄这人眉毛本来就细，还修它做甚？结果江澄有一日晚上在屋里头的厕所改手手、都到脂肪层了。虞紫鸢半夜起来上厕所，嗅到厕所传来一阵血腥味，虞紫鸢于是敲门，敲门不成，虞紫鸢大声问道里面是谁，正要抽出紫电（本文紫电为一把祖传小皮鞭专门用来教训小辈）时江澄只好应声承认，并颤颤巍巍打开了门，虞紫鸢看到这般景象只能送儿子去医院缝完针就把家里所有尖锐物品藏了起来。毕竟是自己亲生儿子\n  卧槽写的好累啊呼叫克劳德给我整成一篇羡澄恩爱乐子故事，休息一段时间再更新"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 480,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "《od祖师》\n背景现代高中生，羡澄不拆不逆，笔者有性别认知障碍不知道羡澄两人男的女的\n\n第一节 初o未耐受，小体重大药效，俩oder大闹云深不知处\n\n  蓝家开了一家全托住宿补习机构，叫云深不知处，这个屌名字一看就知道是蓝启仁这个老古板起的。虞紫鸢恨铁不成钢的立刻就把江澄和魏无羡往里面送。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2110369485014327589",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 363,
+          "like_count": 12753,
+          "listed_count": 0,
+          "media_count": 464,
+          "tweet_count": 6309
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

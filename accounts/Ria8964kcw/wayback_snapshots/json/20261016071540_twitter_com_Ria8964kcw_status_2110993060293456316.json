@@ -1,0 +1,535 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108830341565751297"
+      ],
+      "media_source_tweet_id": [
+        "2108831104904081597"
+      ]
+    },
+    "author_id": "1741807657110147073",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1517239881499480064",
+          "name": "LE SSERAFIM"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1517239881499480064",
+          "name": "LE SSERAFIM"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1517239881499480064",
+          "name": "LE SSERAFIM"
+        }
+      }
+    ],
+    "conversation_id": "2110993060293456316",
+    "created_at": "2026-10-16T07:15:40.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:15:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110993060293456316"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 22,
+          "tag": "Chaewon"
+        },
+        {
+          "end": 34,
+          "start": 31,
+          "tag": "채원"
+        },
+        {
+          "end": 47,
+          "start": 35,
+          "tag": "LE_SSERAFIM"
+        },
+        {
+          "end": 53,
+          "start": 48,
+          "tag": "르세라핌"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2034100384365748224",
+          "start": 3,
+          "username": "kpop_mp4s"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sOyE8kWqkF",
+          "end": 77,
+          "expanded_url": "https://x.com/kpop_mp4s/status/2108831104904081597/video/1",
+          "media_key": "13_2108830341565751297",
+          "start": 54,
+          "url": "https://t.co/sOyE8kWqkF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110993060293456316",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2108830341565751297"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 646
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108831104904081597",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @kpop_mp4s: 261008\n#Chaewon #채원 #LE_SSERAFIM #르세라핌 https://t.co/sOyE8kWqkF"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3947,
+        "height": 1440,
+        "media_key": "13_2108830341565751297",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108830341565751297/img/oiFeUgtyzu5N0h-j.jpg",
+        "public_metrics": {
+          "view_count": 59610
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108830341565751297/vid/avc1/720x1280/Yj9aQtFnaLwbkctK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108830341565751297/pl/ykCcocxlKvgVYK98.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108830341565751297/vid/avc1/480x852/COiHywntQR6iF3Ox.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108830341565751297/vid/avc1/320x568/n-vS1wmg09ZC-J1L.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108830341565751297/vid/avc1/810x1440/LMqFSvMFtA-Rtw4h.mp4"
+          }
+        ],
+        "width": 810
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108830341565751297"
+          ],
+          "media_source_tweet_id": [
+            "2108831104904081597"
+          ]
+        },
+        "author_id": "1741807657110147073",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          }
+        ],
+        "conversation_id": "2110993060293456316",
+        "created_at": "2026-10-16T07:15:40.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:15:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110993060293456316"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 22,
+              "tag": "Chaewon"
+            },
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "채원"
+            },
+            {
+              "end": 47,
+              "start": 35,
+              "tag": "LE_SSERAFIM"
+            },
+            {
+              "end": 53,
+              "start": 48,
+              "tag": "르세라핌"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2034100384365748224",
+              "start": 3,
+              "username": "kpop_mp4s"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sOyE8kWqkF",
+              "end": 77,
+              "expanded_url": "https://x.com/kpop_mp4s/status/2108831104904081597/video/1",
+              "media_key": "13_2108830341565751297",
+              "start": 54,
+              "url": "https://t.co/sOyE8kWqkF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110993060293456316",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2108830341565751297"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 646
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108831104904081597",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @kpop_mp4s: 261008\n#Chaewon #채원 #LE_SSERAFIM #르세라핌 https://t.co/sOyE8kWqkF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108830341565751297"
+          ]
+        },
+        "author_id": "2034100384365748224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1517239881499480064",
+              "name": "LE SSERAFIM"
+            }
+          }
+        ],
+        "conversation_id": "2108831104904081597",
+        "created_at": "2026-10-10T08:04:50.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:04:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108831104904081597"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 15,
+              "start": 7,
+              "tag": "Chaewon"
+            },
+            {
+              "end": 19,
+              "start": 16,
+              "tag": "채원"
+            },
+            {
+              "end": 32,
+              "start": 20,
+              "tag": "LE_SSERAFIM"
+            },
+            {
+              "end": 38,
+              "start": 33,
+              "tag": "르세라핌"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sOyE8kWqkF",
+              "end": 62,
+              "expanded_url": "https://x.com/kpop_mp4s/status/2108831104904081597/video/1",
+              "media_key": "13_2108830341565751297",
+              "start": 39,
+              "url": "https://t.co/sOyE8kWqkF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108831104904081597",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2108830341565751297"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3189,
+          "impression_count": 183551,
+          "like_count": 9454,
+          "quote_count": 9,
+          "reply_count": 0,
+          "retweet_count": 646
+        },
+        "reply_settings": "following",
+        "text": "261008\n#Chaewon #채원 #LE_SSERAFIM #르세라핌 https://t.co/sOyE8kWqkF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-01-01T13:04:55.000Z",
+        "description": "利亚 \n我不撕逼您别找我\n更多的我在 @riafixcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riafixcom"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ria8964kcw",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ria8964kcw",
+                "start": 0,
+                "url": "https://t.co/kiiEbM4KXb"
+              }
+            ]
+          }
+        },
+        "id": "1741807657110147073",
+        "is_identity_verified": false,
+        "location": "你的右心室",
+        "most_recent_tweet_id": "2110993060293456316",
+        "name": "待到秋来九月八我花开后百花杀",
+        "pinned_tweet_id": "2043932097212195254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1741807657110147073/1779355946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005556664745984/74ITlGub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 362,
+          "like_count": 12851,
+          "listed_count": 0,
+          "media_count": 471,
+          "tweet_count": 6353
+        },
+        "url": "https://t.co/kiiEbM4KXb",
+        "username": "Ria8964kcw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T02:51:48.000Z",
+        "description": "Subject KPOP stages.",
+        "id": "2034100384365748224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110485550360641594",
+        "name": "kpop.mp4",
+        "pinned_tweet_id": "2068484419837464906",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034100384365748224/1776343425",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039029128662282240/QaWsG7f__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14934,
+          "following_count": 13,
+          "like_count": 590,
+          "listed_count": 36,
+          "media_count": 369,
+          "tweet_count": 378
+        },
+        "url": "",
+        "username": "kpop_mp4s",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
